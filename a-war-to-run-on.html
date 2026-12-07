@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A War to Run On | Political Hypocrites</title>
+  <meta name="description" content="Why the Democratic leadership has every reason to keep this war going until 2028." />
+  <!-- Open Graph for X/Twitter sharing -->
+  <meta property="og:title" content="A War to Run On | Political Hypocrites" />
+  <meta property="og:description" content="Voters punished the party that started the Iran war and handed Democrats the power of the purse. Then Democrats kept the same two leaders who vote against the war on paper and protect the weapons pipeline every time it counts. An unfinished war is a campaign. A finished one is a Republican accomplishment." />
+  <meta property="og:url" content="https://political-hypocrites.vercel.app/opinions/a-war-to-run-on" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A War to Run On | Political Hypocrites" />
+  <meta name="twitter:description" content="Voters punished the party that started the Iran war and handed Democrats the power of the purse. Then Democrats kept the same two leaders who vote against the war on paper and protect the weapons pipeline every time it counts. An unfinished war is a campaign. A finished one is a Republican accomplishment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --red: #B91C1C;
+      --blue: #1D3A6B;
+      --ink: #F5EDD8;
+      --ink2: #EDE0C4;
+      --ink3: #E5D4AC;
+      --rule: rgba(0,0,0,0.10);
+      --text-body: rgba(20,10,5,0.82);
+      --text-dim: rgba(20,10,5,0.45);
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--ink); color: #1A0F05;
+      font-family: 'Source Serif 4', Georgia, serif; min-height: 100vh;
+    }
+    .top-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.1rem 3rem; border-bottom: 1px solid var(--rule);
+    }
+    .nav-left {
+      font-family: 'Space Mono', monospace; font-size: 0.58rem;
+      color: rgba(20,10,5,0.38); letter-spacing: 0.12em;
+      text-transform: uppercase; text-decoration: none;
+    }
+    .nav-left:hover { color: #1A0F05; }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a {
+      font-family: 'Space Mono', monospace; font-size: 0.62rem;
+      text-decoration: none; color: rgba(20,10,5,0.45);
+      letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -3px; left: 0;
+      width: 0; height: 1px; background: var(--red); transition: width 0.25s ease;
+    }
+    .nav-links a:hover { color: #1A0F05; }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-links a.active { color: #1A0F05; }
+    .nav-links a.active::after { width: 100%; }
+
+    .opinion-banner {
+      background: rgba(185, 28, 28, 0.07);
+      border-bottom: 1px solid rgba(185, 28, 28, 0.25);
+      padding: 0.6rem 3rem;
+      display: flex; align-items: center; gap: 0.8rem;
+    }
+    .opinion-flag {
+      font-family: 'Space Mono', monospace; font-size: 0.52rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--red); white-space: nowrap;
+      border: 1px solid var(--red); padding: 0.2rem 0.5rem;
+    }
+    .opinion-banner p {
+      font-size: 0.75rem; color: rgba(20,10,5,0.38);
+      font-style: italic; line-height: 1.5;
+    }
+
+    .article-header {
+      max-width: 800px; margin: 0 auto;
+      padding: 5rem 3rem 3.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    .breadcrumb { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 2rem; }
+    .breadcrumb a {
+      font-family: 'Space Mono', monospace; font-size: 0.55rem;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: rgba(20,10,5,0.32); text-decoration: none; transition: color 0.2s;
+    }
+    .breadcrumb a:hover { color: #1A0F05; }
+    .breadcrumb span { font-family: 'Space Mono', monospace; font-size: 0.55rem; color: rgba(20,10,5,0.18); }
+    .breadcrumb .current {
+      font-family: 'Space Mono', monospace; font-size: 0.55rem;
+      letter-spacing: 0.16em; text-transform: uppercase; color: var(--red);
+    }
+    .article-label {
+      font-family: 'Space Mono', monospace; font-size: 0.58rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--red); display: block; margin-bottom: 1.4rem;
+    }
+    .article-title {
+      font-family: 'Playfair Display', serif; font-weight: 900;
+      font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 0.95;
+      letter-spacing: -0.02em; color: #1A0F05; margin-bottom: 0.6rem;
+    }
+    .article-title span { color: #f87171; font-style: italic; display: block; }
+    .article-subtitle {
+      font-family: 'Playfair Display', serif; font-size: clamp(1rem, 2vw, 1.2rem);
+      font-style: italic; color: rgba(20,10,5,0.45);
+      line-height: 1.5; margin-bottom: 2.5rem; font-weight: 400;
+    }
+    .article-meta {
+      display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;
+      padding-top: 1.8rem; border-top: 1px solid var(--rule);
+    }
+    .meta-item { display: flex; flex-direction: column; gap: 0.3rem; }
+    .meta-label {
+      font-family: 'Space Mono', monospace; font-size: 0.5rem;
+      letter-spacing: 0.2em; text-transform: uppercase; color: rgba(20,10,5,0.28);
+    }
+    .meta-value {
+      font-family: 'Space Mono', monospace; font-size: 0.6rem;
+      letter-spacing: 0.08em; color: rgba(20,10,5,0.55);
+    }
+    .meta-divider { width: 1px; height: 2.5rem; background: var(--rule); flex-shrink: 0; }
+    .share-btn {
+      margin-left: auto;
+      font-family: 'Space Mono', monospace; font-size: 0.56rem;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: rgba(20,10,5,0.45); text-decoration: none;
+      border: 1px solid var(--rule); padding: 0.4rem 0.8rem;
+      transition: all 0.2s; white-space: nowrap;
+    }
+    .share-btn:hover { color: #1A0F05; border-color: rgba(20,10,5,0.38); }
+
+    .article-body { max-width: 800px; margin: 0 auto; padding: 4rem 3rem 2rem; }
+    .article-section { margin-bottom: 3.5rem; padding-top: 3rem; border-top: 1px solid var(--rule); }
+    .article-section:first-child { border-top: none; padding-top: 0; }
+    .section-label {
+      font-family: 'Space Mono', monospace; font-size: 0.55rem;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--red); display: block; margin-bottom: 0.6rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif; font-weight: 700;
+      font-size: clamp(1.3rem, 2.5vw, 1.75rem); color: #1A0F05;
+      line-height: 1.2; margin-bottom: 1.6rem;
+    }
+    .subsection-title {
+      font-family: 'Playfair Display', serif; font-weight: 700; font-style: italic;
+      font-size: 1.15rem; color: #1A0F05; line-height: 1.3;
+      margin: 2.2rem 0 0.9rem;
+    }
+    .article-lede {
+      font-size: 1.18rem !important; line-height: 1.85 !important; font-weight: 400 !important;
+      color: rgba(20,10,5,0.82); margin-bottom: 2rem !important;
+      padding-bottom: 2rem; border-bottom: 1px solid var(--rule);
+    }
+    .article-body p {
+      font-size: 1.05rem; line-height: 1.95; font-weight: 300;
+      color: var(--text-body); margin-bottom: 1.5rem;
+    }
+    .article-body p:last-child { margin-bottom: 0; }
+    .inline-link { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+    .inline-link:hover { color: var(--red); }
+
+    .opinion-inline {
+      display: inline-block;
+      font-family: 'Space Mono', monospace; font-size: 0.5rem;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--red); border: 1px solid rgba(185,28,28,0.4);
+      padding: 0.15rem 0.4rem; margin-right: 0.5rem;
+      vertical-align: middle; position: relative; top: -1px;
+    }
+
+    .table-wrap { overflow-x: auto; margin: 2rem 0; }
+    .data-table {
+      width: 100%; border-collapse: collapse;
+      background: var(--ink2); border: 1px solid var(--rule);
+      font-size: 0.85rem; line-height: 1.5;
+    }
+    .data-table th {
+      font-family: 'Space Mono', monospace; font-size: 0.52rem; font-weight: 400;
+      letter-spacing: 0.14em; text-transform: uppercase; color: rgba(20,10,5,0.45);
+      text-align: left; padding: 0.8rem 0.9rem; border-bottom: 1px solid rgba(20,10,5,0.18);
+    }
+    .data-table td {
+      padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--rule);
+      color: rgba(20,10,5,0.75); vertical-align: top; font-weight: 300;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+
+    .fn {
+      display: inline-block;
+      font-family: 'Space Mono', monospace; font-size: 0.58rem;
+      line-height: 1; vertical-align: super;
+      color: var(--red); text-decoration: none;
+      margin-left: 1px; padding: 0 1px; transition: color 0.15s; cursor: pointer;
+    }
+    .fn:hover { color: #1A0F05; }
+
+    .bibliography-section {
+      max-width: 800px; margin: 0 auto;
+      padding: 3rem 3rem 4rem;
+      border-top: 1px solid var(--rule);
+    }
+    .bibliography-label {
+      font-family: 'Space Mono', monospace; font-size: 0.58rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(20,10,5,0.28); display: flex;
+      align-items: center; gap: 1rem; margin-bottom: 2rem;
+    }
+    .bibliography-label::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+    .bib-group { margin-bottom: 2rem; }
+    .bib-group-title {
+      font-family: 'Space Mono', monospace; font-size: 0.55rem;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: rgba(20,10,5,0.38); margin-bottom: 0.8rem; display: block;
+    }
+    .bib-list { list-style: none; }
+    .bib-list li {
+      font-size: 0.78rem; line-height: 1.7;
+      color: rgba(20,10,5,0.55); font-weight: 300;
+      padding: 0.4rem 0; border-bottom: 1px solid rgba(0,0,0,0.06);
+      scroll-margin-top: 1.5rem;
+    }
+    .bib-list li:last-child { border-bottom: none; }
+    .bib-list li:target { background: rgba(185,28,28,0.06); }
+    .bib-list a { color: rgba(20,10,5,0.55); text-decoration: underline; text-underline-offset: 2px; }
+    .bib-list a:hover { color: #1A0F05; }
+    .bib-list a.backref { color: var(--red); text-decoration: none; margin-left: 0.4rem; }
+
+    footer {
+      background: #DFD0A8; border-top: 1px solid var(--rule);
+      padding: 2rem 3rem; display: flex;
+      align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-copy {
+      font-family: 'Space Mono', monospace; font-size: 0.57rem;
+      color: rgba(20,10,5,0.25); letter-spacing: 0.06em;
+    }
+    .footer-note {
+      font-size: 0.7rem; color: rgba(20,10,5,0.25);
+      font-style: italic; max-width: 400px; text-align: right; line-height: 1.6;
+    }
+    .bottom-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--red) 50%, var(--blue) 50%); }
+
+    @media (max-width: 720px) {
+      nav { padding: 1rem 1.5rem; flex-wrap: wrap; gap: 0.8rem; }
+      .nav-links { gap: 1.2rem; flex-wrap: wrap; }
+      .opinion-banner { padding: 0.6rem 1.5rem; }
+      .article-header, .article-body, .bibliography-section { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .article-header { padding-top: 3rem; }
+      .meta-divider { display: none; }
+      .share-btn { margin-left: 0; }
+      footer { flex-direction: column; }
+      .footer-note { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-rule"></div>
+
+<nav>
+  <a href="/" class="nav-left">Political Hypocrites</a>
+  <ul class="nav-links">
+    <li><a href="/investigations">Investigations</a></li>
+    <li><a href="/current-events">Current Events</a></li>
+    <li><a href="/presidents">Presidents</a></li>
+    <li><a href="/opinions" class="active">Opinions</a></li>
+    <li><a href="/about">About</a></li>
+  </ul>
+</nav>
+
+<div class="opinion-banner">
+  <span class="opinion-flag">Opinion</span>
+  <p>This is an Opinion piece. It is the author's argument, built on the documented record. Every fact is sourced, and opinion is labeled where it appears.</p>
+</div>
+
+<div class="article-header">
+  <div class="breadcrumb">
+    <a href="/opinions">Opinions</a>
+    <span>&rsaquo;</span>
+    <span class="current">A War to Run On</span>
+  </div>
+  <span class="article-label">Opinion | December 7, 2026</span>
+  <h1 class="article-title">
+    A War
+    <span>to Run On</span>
+  </h1>
+  <p class="article-subtitle">Why the Democratic leadership has every reason to keep this war going until 2028</p>
+  <div class="article-meta">
+    <div class="meta-item">
+      <span class="meta-label">Published</span>
+      <span class="meta-value">December 7, 2026</span>
+    </div>
+    <div class="meta-divider"></div>
+    <div class="meta-item">
+      <span class="meta-label">Category</span>
+      <span class="meta-value">Opinion</span>
+    </div>
+    <div class="meta-divider"></div>
+    <div class="meta-item">
+      <span class="meta-label">Sections</span>
+      <span class="meta-value">Nine</span>
+    </div>
+    <a href="https://twitter.com/intent/tweet?text=A+War+to+Run+On%3A+Why+the+Democratic+leadership+has+every+reason+to+keep+this+war+going+until+2028&url=https://political-hypocrites.vercel.app/opinions/a-war-to-run-on" target="_blank" rel="noopener" class="share-btn">Share on X</a>
+  </div>
+</div>
+
+<div class="article-body">
+
+  <div class="article-section">
+    <span class="section-label">Section One</span>
+    <h2 class="section-title">What We Voted For</h2>
+    <p class="article-lede">On the morning of November 6, 2024, Donald Trump took the stage in Palm Beach and told the country exactly what he was going to do. "I'm not going to start a war, I'm going to stop wars."<a href="#fn1" class="fn" id="ref1">[1]</a> I remember hearing that and believing a real line had been drawn. A lot of us voted on that promise. Some of us voted on it above everything else.</p>
+    <p>Fifteen months later, on February 28, 2026, the United States and Israel launched a full-scale military campaign against Iran.<a href="#fn2" class="fn" id="ref2">[2]</a> The first phase lasted 38 days. Thirteen American service members were killed and 372 were wounded.<a href="#fn3" class="fn" id="ref3">[3]</a> A ceasefire came in April, then broke down in early July, and the bombing started again.<a href="#fn4" class="fn" id="ref4">[4]</a> As I write this in December, a deal to end it is still only moving toward a formal signing.<a href="#fn5" class="fn" id="ref5">[5]</a> The man who promised to stop wars started one, without a vote from Congress, and it is still not over.</p>
+    <p>On November 3, 2026, the country answered him.</p>
+    <p>Trump went into Election Day with a 38 percent approval rating among voters, the lowest for any president in a midterm, according to CBS News exit polling.<a href="#fn6" class="fn" id="ref6">[6]</a> About six in ten voters told the AP's Election Day survey that using military force against Iran was the wrong decision.<a href="#fn7" class="fn" id="ref7">[7]</a> Nearly three quarters of voters told NBC's exit poll that the war was a crucial factor in their vote, and those voters broke for Democrats 62 to 35.<a href="#fn8" class="fn" id="ref8">[8]</a></p>
+    <p>The result was a wipeout. Democrats will hold 56 Senate seats in January, their largest majority in 16 years.<a href="#fn9" class="fn" id="ref9">[9]</a> In the House they are on track for at least 257 seats.<a href="#fn10" class="fn" id="ref10">[10]</a> Look at where the Senate seats flipped. In Texas, James Talarico beat Ken Paxton and became the first Democrat to win a statewide race there since 1994.<a href="#fn11" class="fn" id="ref11">[11]</a> In Mississippi, Scott Colom unseated Cindy Hyde-Smith.<a href="#fn12" class="fn" id="ref12">[12]</a> In Alaska, Mary Peltola flipped a seat.<a href="#fn9" class="fn">[9]</a> None of those are blue states. None of those voters were asking for a revolution.</p>
+    <p>So let me be clear about what this election was not. It was not America turning to socialism. The Democratic Socialists of America had their best night ever, and it came to six new House seats, every one of them in a district that was already reliably blue.<a href="#fn13" class="fn" id="ref13">[13]</a> Add Alexandria Ocasio-Cortez and Rashida Tlaib, who were already DSA members, and the bloc comes to eight seats, in a Democratic caucus of more than 250. The DSA won where Democrats always win. Everywhere else, the voters who decided this election were moderates, independents, and a lot of people who voted for Trump two years ago.</p>
+    <p><span class="opinion-inline">Opinion</span> I do not think a DSA candidate survives a national election, and I do not think it is close. Winning a deep blue House district, or even New York City, is not the same as winning Pennsylvania, Georgia, and Arizona in the same year. The 2026 map does not show a country moving left. It shows a country punishing a president for breaking his word.</p>
+    <p><span class="opinion-inline">Opinion</span> The coverage tells a different story. NPR called it a historic night for the movement and reported that the number of DSA members in the House will grow fourfold.<a href="#fn13" class="fn">[13]</a> I think that framing is wrong. Going from two members to eight, every one of them in a deep blue seat, is not a national movement. The DSA is moving too fast. I believe one of its members is going to go too far on the national stage, and when that happens the movement will lose whatever interest it has built outside those districts.</p>
+    <p>The message after the election was just as clear. A week later, a Reuters/Ipsos poll found that 71 percent of Americans want the new Congress to pass legislation ending the Iran war. That included 93 percent of Democrats and 51 percent of Republicans.<a href="#fn14" class="fn" id="ref14">[14]</a> A majority of Trump's own party wants Congress to end his war.</p>
+    <p><span class="opinion-inline">Opinion</span> This was an indictment of Donald Trump, plain and simple. Voters were sending two messages: stop the war, and bring down the cost of living. They handed Democrats both chambers of Congress and the power of the purse to do it. The question this piece asks is whether the people Democrats just put in charge of that power have any intention of using it.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Two</span>
+    <h2 class="section-title">The Same Faces at the Top</h2>
+    <p>On November 18, House Democrats nominated Hakeem Jeffries for Speaker, 251 to 11.<a href="#fn15" class="fn" id="ref15">[15]</a> Two weeks later, Senate Democrats kept Chuck Schumer as their leader, 38 to 12, over Chris Van Hollen.<a href="#fn16" class="fn" id="ref16">[16]</a> Voters had just delivered the biggest Democratic wave in decades and asked for change. The party answered by keeping the exact same two men in charge. So before I ask whether these two will end the war, I want to look at what they have actually done.</p>
+    <h3 class="subsection-title">Chuck Schumer</h3>
+    <p>Schumer has led Senate Democrats for ten years, and his foreign policy record goes back much further. In 2002, he voted to give George W. Bush the authority to invade Iraq.<a href="#fn17" class="fn" id="ref17">[17]</a> In 2015, he broke with his own party's president and came out against the Iran nuclear deal. He said he did not see war as the answer, but did not believe Iran would change.<a href="#fn18" class="fn" id="ref18">[18]</a> He was one of the few Democrats in the Senate to oppose it.</p>
+    <p>To be fair to him, he has spent 2026 on the right side of the Iran war, at least in words. After the April ceasefire, he called it one of the very worst military and foreign policy actions the United States has ever taken.<a href="#fn19" class="fn" id="ref19">[19]</a> He led Senate Democrats through vote after vote on war powers resolutions to end it, and Republicans blocked them each time.<a href="#fn20" class="fn" id="ref20">[20]</a></p>
+    <p>But a war powers resolution is not the same as cutting off the money. On April 15, 2026, Bernie Sanders forced two votes to block weapons sales to Israel, which was fighting the Iran war alongside us. One would have blocked $151 million in 1,000-pound bombs. The other would have blocked $295 million in armored bulldozers.<a href="#fn21" class="fn" id="ref21">[21]</a> Forty of the 47 Democratic senators voted to block the bulldozer sale, a record.<a href="#fn22" class="fn" id="ref22">[22]</a> Chuck Schumer was not one of them. He voted against both resolutions.<a href="#fn23" class="fn" id="ref23">[23]</a> Two days earlier, on April 13, nearly a hundred protesters were arrested outside his and Kirsten Gillibrand's New York offices demanding they block those sales.<a href="#fn24" class="fn" id="ref24">[24]</a></p>
+    <h3 class="subsection-title">Hakeem Jeffries</h3>
+    <p>Jeffries has led House Democrats since 2023 and is about to become the first Black Speaker in American history. His record follows the same pattern as Schumer's. He called for the House to vote on curbing the Iran war,<a href="#fn25" class="fn" id="ref25">[25]</a> and House Democrats passed war powers resolutions twice.</p>
+    <p>Then, on July 15, 2026, the House got its first direct vote of this Congress on taxpayer aid to Israel. Thomas Massie offered an amendment to strip $3.3 billion in military aid from the spending bill. More than half of House Democrats, 103 of them, voted for it, including Nancy Pelosi and Jeffries' own whip, Katherine Clark.<a href="#fn26" class="fn" id="ref26">[26]</a> Jeffries voted no. He called the amendment "overly broad," arguing that it would also cut humanitarian and counterterrorism funding.<a href="#fn27" class="fn" id="ref27">[27]</a> Leadership chose not to whip the vote either way, and the aid survived 314 to 104.<a href="#fn28" class="fn" id="ref28">[28]</a></p>
+    <p>Nine days after the midterms, Jeffries said American policy toward Israel needs "dramatic change," including its military assistance. He stopped short of endorsing any actual proposal to make that happen.<a href="#fn29" class="fn" id="ref29">[29]</a></p>
+    <h3 class="subsection-title">The pattern</h3>
+    <p>Put their records side by side and the pattern is hard to miss. When a vote is a statement, they vote against the war. When a vote touches the weapons pipeline, they vote to keep it open. Pro-Israel groups have noticed the same thing. The American Jewish Committee's post-election analysis notes that both men have maintained support for Israel's security and opposed recent efforts to cut U.S. aid.<a href="#fn30" class="fn" id="ref30">[30]</a></p>
+    <p><span class="opinion-inline">Opinion</span> I do not believe either of these men is going to cut off the money. They will keep voting against the war on paper, because 71 percent of the country wants it over and they can count. But the war powers resolutions they championed were always going to be vetoed by Trump. The power that actually ends a war is the power of the purse, and starting in January, they hold it. Every time they have had a chance to use that power, even when most of their own caucus was ready, they have said no. Opposing the war is the easy part. Cutting off what pays for it is the hard part, and so far they have refused to do it.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Three</span>
+    <h2 class="section-title">The Money</h2>
+    <p>Before I get into the numbers, I need to explain how this money moves, because it is the single most misunderstood thing about AIPAC.</p>
+    <p>AIPAC's PAC, as a PAC, can only hand a candidate $5,000 per election.<a href="#fn31" class="fn" id="ref31">[31]</a> That is the number defenders point to. But that is not how most of the money moves. AIPAC's PAC works mainly as a conduit: individual donors write checks through AIPAC, earmarked for a specific candidate, and AIPAC passes them along.<a href="#fn32" class="fn" id="ref32">[32]</a> The money comes from individuals, but AIPAC organizes it, directs it, and tracks it. That is how AIPAC's PAC became by far the largest PAC contributor in the 2024 cycle, sending more than $55 million to federal candidates.<a href="#fn33" class="fn" id="ref33">[33]</a></p>
+    <p>Then there is a third category: the wider pro-Israel network. That means every PAC and donor that OpenSecrets classifies as pro-Israel, which includes groups that disagree with AIPAC on policy. I am going to keep these numbers separate, because lumping them together is how people get fact-checked.</p>
+    <h3 class="subsection-title">Hakeem Jeffries</h3>
+    <p>For the 2025 to 2026 cycle, OpenSecrets lists $49,565 in AIPAC-facilitated donations to Jeffries, plus $11,700 that OpenSecrets counts as direct contributions from AIPAC's PAC itself. Count the full pro-Israel category and the figure for this cycle alone is $314,810.<a href="#fn34" class="fn" id="ref34">[34]</a> Over his career through 2024, OpenSecrets data puts his pro-Israel total at roughly $1.74 million. Snopes rated the claim that he takes AIPAC money as true.<a href="#fn35" class="fn" id="ref35">[35]</a></p>
+    <p>In the 2024 cycle, Jeffries was one of AIPAC's top five recipients in all of Congress.<a href="#fn36" class="fn" id="ref36">[36]</a> In February 2025, AIPAC's PAC sent $250,000 to his joint fundraising committee in a single month. Much of it came as $15,000 earmarked checks, according to Sludge's review of FEC data.<a href="#fn37" class="fn" id="ref37">[37]</a></p>
+    <p>Here is why that matters. Asked about AIPAC money on WNYC in November 2025, Jeffries said AIPAC's PAC can only give $5,000 or $10,000 per cycle.<a href="#fn38" class="fn" id="ref38">[38]</a> That is technically true of the PAC's own money, and it leaves out how most of AIPAC's money actually reaches him. Five years earlier, speaking at an AIPAC event in 2020, he called Jerusalem the "sixth borough" of New York City.<a href="#fn39" class="fn" id="ref39">[39]</a></p>
+    <h3 class="subsection-title">Chuck Schumer</h3>
+    <p>Schumer's AIPAC-specific number is smaller, because AIPAC only started giving directly in 2022. Schumer was on the ballot that year, winning reelection in the AIPAC PAC's first cycle, and he has not faced voters since. FEC records compiled by ProPublica show 33 PAC contributions totaling $43,400 to Friends of Schumer since February 2022.<a href="#fn40" class="fn" id="ref40">[40]</a> His career total from the wider pro-Israel network is much larger: about $1.73 million. Among members of Congress still in office, only Mitch McConnell ranked higher in a 2023 ranking.<a href="#fn41" class="fn" id="ref41">[41]</a> Schumer is up for reelection in 2028, so watch what flows to him over the next two years.</p>
+    <h3 class="subsection-title">This is not a Democratic problem</h3>
+    <p>None of this is unique to Democrats, and I am not going to pretend it is. In the first half of 2025, the top recipient of AIPAC PAC money in all of Congress was Republican Speaker Mike Johnson, who took in $625,000.<a href="#fn42" class="fn" id="ref42">[42]</a> AIPAC funds both parties' leaders because it wants access to whoever holds power. That is exactly why the people running the next Congress matter.</p>
+    <p><span class="opinion-inline">Opinion</span> I cannot prove a single vote was bought, and I am not going to claim that. Campaign money shows a relationship, not a transaction. But look at the relationship. The two men who will control the House and Senate floors in January have each pulled in seven figures from the pro-Israel network over their careers. One of them is among AIPAC's top recipients and publicly downplays how that money reaches him. And when the votes came up to stop weapons from flowing, both of them voted to keep them flowing. You can call that a coincidence. I don't.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Four</span>
+    <h2 class="section-title">The House of AIPAC</h2>
+    <p>For most of its history, AIPAC did not endorse candidates or give them money. It lobbied. That was the model for decades, according to people who worked there.<a href="#fn43" class="fn" id="ref43">[43]</a> That changed in December 2021, when AIPAC created its own PAC. A month later, it launched a super PAC, the United Democracy Project, which can spend unlimited amounts for or against candidates.<a href="#fn44" class="fn" id="ref44">[44]</a> In five years, AIPAC went from not endorsing anyone to helping elect a majority of Congress.</p>
+    <h3 class="subsection-title">The record before 2026</h3>
+    <p>The new strategy worked almost immediately. In 2022, 69 percent of the super PAC's spending went to races where it got the result it wanted. In 2024, that number rose to 87 percent.<a href="#fn45" class="fn" id="ref45">[45]</a> After the 2024 election, AIPAC put out its own tally: 361 endorsed candidates, covering 75 percent of House members and 84 percent of senators who were up that year. Of those, 326 won their general elections, 120 Democrats and 206 Republicans.<a href="#fn46" class="fn" id="ref46">[46]</a> That was the cycle when its super PAC spent heavily to defeat two sitting Democrats, Jamaal Bowman and Cori Bush.</p>
+    <h3 class="subsection-title">2026: a bad year that still ended in a majority</h3>
+    <p>This year AIPAC spent more than ever. The Intercept tallied $53.3 million in direct AIPAC contributions and $66.7 million in super PAC spending, roughly $120 million in total.<a href="#fn47" class="fn" id="ref47">[47]</a> The super PAC or AIPAC spent money on 333 of the 473 seats up for election.<a href="#fn48" class="fn" id="ref48">[48]</a></p>
+    <p>And a lot of it was wasted. Of the $84.1 million spent through its super PAC and allied PACs in decided races, $55.3 million went to candidates who lost.<a href="#fn49" class="fn" id="ref49">[49]</a> The biggest loss was in Michigan, where it poured $31.47 million into trying to stop Abdul El-Sayed and failed in both the primary and the general.<a href="#fn50" class="fn" id="ref50">[50]</a> In Illinois, it spent $6.31 million trying to stop Daniel Biss and failed there too.<a href="#fn50" class="fn">[50]</a> It also started hiding more of its spending. It routed money through pop-up PACs with harmless-sounding names that did not have to disclose their donors until after the primaries were over.<a href="#fn51" class="fn" id="ref51">[51]</a></p>
+    <p>By AIPAC's old standards, that is a collapse. Then look at who is actually walking into the House in January.</p>
+    <p>According to Track AIPAC, which counts any member who received money directly from AIPAC in either of their last two elections, the House of the 120th Congress will look like this:<a href="#fn52" class="fn" id="ref52">[52]</a></p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th></th><th>Seats</th><th>Change</th></tr></thead>
+      <tbody>
+        <tr><td>Democrats without AIPAC money</td><td>143</td><td>+59</td></tr>
+        <tr><td>Democrats with AIPAC money</td><td>116</td><td>-13</td></tr>
+        <tr><td>Republicans with AIPAC money</td><td>160</td><td>-42</td></tr>
+        <tr><td>Republicans without AIPAC money</td><td>14</td><td>-4</td></tr>
+        <tr><td>Not yet called</td><td>2</td><td></td></tr>
+      </tbody>
+    </table></div>
+    <p>That's 276 AIPAC-backed members in a 435-seat House. It takes 218 to control the chamber.</p>
+    <p>The breakdown matters. Almost every new Democratic seat went to someone without AIPAC money. That is a real shift, and voters deserve credit for it. But 116 House Democrats, about 45 percent of the caucus, still took AIPAC money, and that group includes the man who will hold the Speaker's gavel. On the Republican side, it is 160 of 174 members. That is 92 percent.</p>
+    <p>AIPAC is not hiding from any of this. The day after the election, it said that more than 234 candidates its members supported had already won, with more races still to be called.<a href="#fn53" class="fn" id="ref53">[53]</a></p>
+    <p><span class="opinion-inline">Opinion</span> This is the part I want people to sit with. This was the worst election AIPAC has had since it started spending directly. It lost its most expensive races, it lost to candidates who ran openly against it, and its endorsement turned into a liability in Democratic primaries. And it still has a majority of the House. When a group's worst year still leaves it controlling the chamber, the problem was never one election. The problem is that this many members of Congress, in both parties, have been taking its money for years, and voters can only clear out a fraction of them at a time.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Five</span>
+    <h2 class="section-title">The Record</h2>
+    <p>If I am going to accuse anyone of hypocrisy on war, I need to show the votes. So here is every major Middle East war vote Congress has taken since September 11, 2001, broken down by party wherever the roll calls allow it.</p>
+    <h3 class="subsection-title">The votes, 2001 to 2023</h3>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th>Year</th><th>Vote</th><th>Result</th><th>Republicans</th><th>Democrats</th></tr></thead>
+      <tbody>
+        <tr><td>2001</td><td>Authorization for war after 9/11<a href="#fn54" class="fn" id="ref54">[54]</a></td><td>House 420-1, Senate 98-0</td><td>All yes</td><td>All yes except Rep. Barbara Lee</td></tr>
+        <tr><td>2002</td><td>Iraq war authorization, House<a href="#fn55" class="fn" id="ref55">[55]</a></td><td>Passed 296-133</td><td>215 yes, 6 no</td><td>81 yes, 126 no</td></tr>
+        <tr><td>2002</td><td>Iraq war authorization, Senate<a href="#fn56" class="fn" id="ref56">[56]</a></td><td>Passed 77-23</td><td>48 yes, 1 no</td><td>29 yes, 21 no</td></tr>
+        <tr><td>2011</td><td>Authorize Obama's Libya campaign, House<a href="#fn57" class="fn" id="ref57">[57]</a></td><td>Failed 123-295</td><td>8 yes, 225 no</td><td>115 yes, 70 no</td></tr>
+        <tr><td>2011</td><td>Cut off Libya funding, House<a href="#fn58" class="fn" id="ref58">[58]</a></td><td>Failed 180-238</td><td>144 yes, 89 no</td><td>36 yes, 149 no</td></tr>
+        <tr><td>2013</td><td>Strike Syria<a href="#fn59" class="fn" id="ref59">[59]</a></td><td>No floor vote held; Senate Foreign Relations approved 10-7</td><td></td><td></td></tr>
+        <tr><td>2014</td><td>Arm Syrian rebels, House<a href="#fn60" class="fn" id="ref60">[60]</a></td><td>Passed 273-156</td><td>159 yes, 71 no</td><td>114 yes, 85 no</td></tr>
+        <tr><td>2014</td><td>Arm Syrian rebels, Senate<a href="#fn61" class="fn" id="ref61">[61]</a></td><td>Passed 78-22</td><td>12 no</td><td>10 no</td></tr>
+        <tr><td>2019</td><td>End U.S. role in Yemen war<a href="#fn62" class="fn" id="ref62">[62]</a></td><td>Senate 54-46, House 247-175; vetoed</td><td>7 senators, 16 House members yes</td><td>Voted yes</td></tr>
+        <tr><td>2020</td><td>Limit Trump's Iran war powers<a href="#fn63" class="fn" id="ref63">[63]</a></td><td>Senate 55-45, House 227-186; vetoed</td><td>8 senators yes</td><td>All senators yes</td></tr>
+        <tr><td>2021</td><td>Repeal Iraq authorization, House<a href="#fn64" class="fn" id="ref64">[64]</a></td><td>Passed 268-161</td><td>49 yes, 160 no</td><td>219 yes, 1 no</td></tr>
+        <tr><td>2023</td><td>Repeal Iraq authorization, Senate<a href="#fn64" class="fn">[64]</a></td><td>Passed 66-30</td><td>18 yes</td><td>Voted yes</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="subsection-title">The votes on Trump's Iran wars, 2025 to 2026</h3>
+    <p>In June 2025, during the Twelve-Day War, the Senate voted against even advancing a war powers resolution on Iran.<a href="#fn65" class="fn" id="ref65">[65]</a> After the U.S. and Israel launched their war on February 28, 2026, Congress voted again and again:</p>
+    <p><b>March 4:</b> The Senate blocked a war powers resolution, 47-52. Rand Paul was the only Republican to vote yes, and John Fetterman was the only Democrat to vote no.<a href="#fn66" class="fn" id="ref66">[66]</a></p>
+    <p><b>March 5:</b> The House rejected Thomas Massie's war powers resolution, 212-219. Two Republicans, Massie and Warren Davidson, voted yes. Four Democrats, Jared Golden, Greg Landsman, Juan Vargas, and Henry Cuellar, voted no.<a href="#fn66" class="fn">[66]</a></p>
+    <p><b>April 15:</b> The Senate blocked Tammy Duckworth's war powers resolution, 47-52, the fourth Senate attempt in 47 days.<a href="#fn67" class="fn" id="ref67">[67]</a></p>
+    <p><b>April 16:</b> The House rejected another resolution, 213-214.<a href="#fn68" class="fn" id="ref68">[68]</a></p>
+    <p><b>May 13 and May 14:</b> The Senate blocked another resolution, 49-50, with three Republicans voting yes. The next day, a House war powers resolution failed on a 212-212 tie. Three Republicans voted yes, and Rep. Jared Golden of Maine was the only Democrat to vote no.<a href="#fn69" class="fn" id="ref69">[69]</a></p>
+    <p><b>June 3 and June 23:</b> For the first time in this war, a resolution passed both chambers. But it was a concurrent resolution, and that kind of measure never reaches the president's desk and does not carry the force of law.<a href="#fn70" class="fn" id="ref70">[70]</a> The next day, after Trump berated Senate Republicans at a closed-door lunch, they reversed course and blocked a separate resolution, 50-47.<a href="#fn71" class="fn" id="ref71">[71]</a></p>
+    <p><b>July 23:</b> The House passed a resolution to end the war, 214-208. That same day, the Senate rejected its version, 47-49.<a href="#fn72" class="fn" id="ref72">[72]</a></p>
+    <p>In the House, Democratic defections were rare. Four Democrats voted against the first resolution in March. After that, Jared Golden was the only House Democrat to vote against these resolutions, until he switched to yes in June. Republicans broke ranks in even smaller numbers: two in the House in March, three in May, and in the Senate, from Rand Paul alone in March and April to four on the June 23 vote. Fetterman was the one Democratic exception in the Senate.<a href="#fn73" class="fn" id="ref73">[73]</a></p>
+    <h3 class="subsection-title">What the record actually shows</h3>
+    <p>Line the votes up by who was president, and the pattern is impossible to miss.</p>
+    <p>When George W. Bush asked for the Iraq war, House Republicans voted 215 to 6 to give it to him. Nine years later, when Barack Obama went into Libya, House Republicans voted 225 to 8 against authorizing it. Same party, same region, opposite answer. The difference was whose name was on the order.</p>
+    <p>Democrats do the exact same thing. In 2011 and 2014, under Obama, Democrats gave Libya 115 votes to authorize it and gave the Syrian rebel program 114 votes. Under Trump, they have voted against his wars almost to a person. If you think Democrats became the anti-war party on principle, look at how they voted when their own president was the one bombing.</p>
+    <p>There is one more pattern, and it matters most for where we are right now. In 2011, the House voted down Obama's Libya authorization, and then, the same afternoon, refused to cut off the money for it.<a href="#fn74" class="fn" id="ref74">[74]</a> It protested the war on paper and kept paying for it. In 2026, Congress has done the same thing. The war powers resolutions that pass get vetoed or were never binding to begin with, and no resolution under the War Powers Act ordering a president to end hostilities has ever survived a veto.<a href="#fn75" class="fn" id="ref75">[75]</a> The irony is that the War Powers Resolution itself only became law in 1973 because Congress overrode Richard Nixon's veto. Congress has not overridden a president on war powers since. A president can veto a bill that cuts off war money, but he cannot veto money into existence. If Congress leaves the war money out of a spending bill, his only options are to sign it or veto the whole bill and own the standoff. Neither party has used that power for any war on this list.</p>
+    <p><span class="opinion-inline">Opinion</span> Neither party has an anti-war position. Both parties have an anti-the-other-party's-war position. Republicans love war under a Republican president and discover the Constitution under a Democrat. Democrats did it in the other direction. The only people in this entire record who voted the same way no matter who was president are a handful of members like Barbara Lee, Thomas Massie, and Rand Paul, and both parties have spent years treating them as problems.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Six</span>
+    <h2 class="section-title">The 2028 Incentive</h2>
+    <p><span class="opinion-inline">Opinion</span> This section is my argument. I can't read anyone's mind, and I'm not going to pretend I can. But I can read incentives, and the incentives here point in one direction.</p>
+    <h3 class="subsection-title">The country has already decided</h3>
+    <p>Americans want this war over. After the election, a Reuters/Ipsos poll found 71 percent want Congress to pass legislation ending it.<a href="#fn76" class="fn" id="ref76">[76]</a> Later in November, another survey found 55 percent of voters want the war ended immediately, whatever the terms, and that includes 80 percent of Democrats.<a href="#fn77" class="fn" id="ref77">[77]</a> When seven in ten people agree on anything in this country, the politicians are going to fight over who gets credit for it.</p>
+    <h3 class="subsection-title">How you win by ending a war</h3>
+    <p>Donald Trump showed everyone how this works in 2024. He promised to end Russia's war in Ukraine "in 24 hours."<a href="#fn78" class="fn" id="ref78">[78]</a> He said again and again that he would bring the Gaza war to an immediate end.<a href="#fn79" class="fn" id="ref79">[79]</a> On election night, he said he wasn't going to start wars, he was going to stop them. Being the "end the war" candidate helped put him back in the White House.</p>
+    <p>Then look at what he delivered. In October 2025, under his 20-point plan, Hamas released the last 20 living hostages and Trump declared the Gaza war over.<a href="#fn80" class="fn" id="ref80">[80]</a> That's a result he can point to. Ukraine is another story. As of late October 2026, talks had made no progress on the security arrangements needed to hold any peace deal together.<a href="#fn81" class="fn" id="ref81">[81]</a> The war he promised to end in a day is still going almost two years later.</p>
+    <p>The lesson both parties learned from that is simple. Running on ending a war works, whether or not you deliver.</p>
+    <h3 class="subsection-title">Trump said the quiet part out loud</h3>
+    <p>On the morning of the midterms, Trump went on Fox News and announced that the United States would stop its roughly $4 billion in annual military aid to Israel. Then he explained why. "It's a bad talking point," he said, singling out Abdul El-Sayed in Michigan.<a href="#fn82" class="fn" id="ref82">[82]</a> He described ending the aid as a way to take a political weapon away from the left. The president of the United States openly treated military aid in an active war zone as a campaign problem to be managed.</p>
+    <p>That logic doesn't belong to one party. If a Republican president will move on Israel aid to take a talking point away from Democrats, it is not a stretch to ask whether Democrats see the war the same way, as a talking point to keep.</p>
+    <h3 class="subsection-title">The two roads to 2028</h3>
+    <p>There are two ways this goes.</p>
+    <p>In the first, the war ends on Trump's watch. A deal to end it was already moving toward a formal signing in late November.<a href="#fn83" class="fn" id="ref83">[83]</a> If it holds, whoever runs for the Republican nomination in 2028 gets to say their party ended the war. Never mind that their party also started it.</p>
+    <p>In the second, the war drags on. Then the Democratic nominee gets to run exactly the campaign Trump ran in 2024: the country is sick of war, the other side started it, and I'll end it. The 2028 candidates are already lining up for that fight. Potential contenders are being tested on Gaza as they campaign around the country.<a href="#fn84" class="fn" id="ref84">[84]</a> Tim Walz, who is considering a run, has said Israel will still be an issue in 2028.<a href="#fn85" class="fn" id="ref85">[85]</a></p>
+    <p>One road hands Republicans a win. The other hands Democrats their best issue. You don't need a conspiracy to see which one Democratic leadership benefits from. You just need to know which one gets them the White House.</p>
+    <h3 class="subsection-title">The test is the money, and it starts in January</h3>
+    <p>This is where the argument stops being theory. In June, the White House asked Congress for $87.6 billion, including $67 billion for the Pentagon, much of it tied to the Iran war.<a href="#fn86" class="fn" id="ref86">[86]</a> Democrats said they would not support it. Patty Murray, the top Democrat on Senate Appropriations, said she would not rubber-stamp tens of billions more for what she called a disastrous war of choice.<a href="#fn87" class="fn" id="ref87">[87]</a> In January, Democrats stop being the minority that complains and become the majority that writes the spending bills.</p>
+    <p>Trump can veto a war powers resolution. He cannot veto money into existence. If a spending bill leaves the war money out, his only options are to sign it or veto the whole bill and own the standoff.</p>
+    <p><span class="opinion-inline">Opinion</span> Here is the prediction I am putting my name on. Democratic leadership will keep voting against the war on paper and keep giving speeches about ending it. What they will not do is use the power of the purse to actually force it to end, because a war that ends in 2027 is a war Republicans get to take credit for in 2028. Schumer and Jeffries have already shown us, in April and in July, that when the vote is about the weapons and the money, they protect the pipeline. I hope I am wrong. Section 9 tells you exactly what to watch, so you can judge for yourself whether I was.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Seven</span>
+    <h2 class="section-title">The Alternatives</h2>
+    <p>There is a fair question waiting for me at this point: if the leadership is the problem, what about the people voters sent to replace it? Two groups came out of this election as the new faces of the Democratic left. One is James Talarico, the Texas senator-elect. The other is the Democratic Socialists of America bloc in the House, which grows to eight members in January. I am going to criticize both, and I am going to do it on their records and their own words. Not with labels, and not with the kind of smears both parties' online armies throw around. If an argument against someone needs a slur to work, it is not an argument.</p>
+    <h3 class="subsection-title">James Talarico</h3>
+    <p>Let me give him his due first. Talarico refused AIPAC money, said he would not vote to send weapons to the Netanyahu government, and said military aid should be conditioned on ending the destruction in Gaza and the West Bank.<a href="#fn88" class="fn" id="ref88">[88]</a> On the war and the lobby, he ran on almost exactly what this piece argues for. And he is clearly not bad at politics. He won Texas by more than 12 points, in a state Democrats had not won statewide since 1994.<a href="#fn89" class="fn" id="ref89">[89]</a></p>
+    <p>My problem with Talarico is how he uses religion to make policy arguments.</p>
+    <p>In 2021, arguing against a Republican bill on transgender youth in sports, he told the Texas House that "God is nonbinary." He based that on the two Hebrew words used for God in the opening lines of Genesis.<a href="#fn90" class="fn" id="ref90">[90]</a> On Joe Rogan's podcast in 2025, he argued that the Bible permits abortion, pointing to the angel Gabriel asking Mary whether she was willing to carry Jesus.<a href="#fn91" class="fn" id="ref91">[91]</a> In a 2021 podcast interview that resurfaced this year, he described himself as "a Christian who hates Christianity." His campaign responded that he obviously does not hate the faith.<a href="#fn92" class="fn" id="ref92">[92]</a> In January, he said atheists are more "Christ-like" than some of his Christian colleagues in the Texas House.<a href="#fn93" class="fn" id="ref93">[93]</a></p>
+    <p>To be fair to him again, he has defended all of this. He called the nonbinary remark politically provocative but not theologically controversial, and said most Christians believe God is beyond gender.<a href="#fn94" class="fn" id="ref94">[94]</a></p>
+    <p><span class="opinion-inline">Opinion</span> I am not religious, so I have no stake in whose reading of Genesis is correct. That is exactly why this bothers me. When a politician uses his interpretation of scripture to win an argument about a bill, he is asking voters to accept that God agrees with his policy. I would say the same thing to a Republican who quotes the Bible on the House floor to pass a law, and plenty of them do. Talarico is not offering a separation of faith and politics. He is offering a different theology for the same practice. You can be right about AIPAC and the war and still be wrong about turning scripture into a policy tool, and I think he is.</p>
+    <h3 class="subsection-title">The DSA bloc</h3>
+    <p>Six DSA-backed candidates won House seats: Darializa Avila Chevalier and Claire Valdez in New York, Melat Kiros in Colorado, Angela Gonzales-Torres in California, Donavan McKinney in Michigan, and Chris Rabb in Pennsylvania.<a href="#fn95" class="fn" id="ref95">[95]</a> All six won in reliably blue districts. They join Alexandria Ocasio-Cortez and Rashida Tlaib, the two DSA members already in the House.<a href="#fn95" class="fn">[95]</a></p>
+    <p>On the war, they have been the most consistent people in this entire story. They swore off pro-Israel lobbying money, condemned the war in Gaza, and called for ending military aid to Israel.<a href="#fn96" class="fn" id="ref96">[96]</a> After the election, DSA's national co-chair said ending the Iran war would be a primary goal.<a href="#fn97" class="fn" id="ref97">[97]</a> If you only judged them on foreign policy, they voted the way the country did.</p>
+    <p>But they did not run only on foreign policy. They won by championing universal healthcare and childcare, along with more polarizing positions like abolishing ICE.<a href="#fn98" class="fn" id="ref98">[98]</a> Their flagship idea, single-payer "Medicare for All," is not cheap by anyone's math. The nonpartisan Committee for a Responsible Federal Budget estimates it would add $25 trillion to $35 trillion in federal spending over ten years. The Urban Institute, a center-left think tank, puts it at $32 trillion to $38 trillion.<a href="#fn99" class="fn" id="ref99">[99]</a></p>
+    <h3 class="subsection-title">Why the mainstream always pivots</h3>
+    <p>The establishment Democrats know that number, and that's why they never stick with Medicare for All. Kamala Harris is the clearest example. In 2017, she was one of the first senators to co-sponsor Bernie Sanders' Medicare for All bill, which would have essentially eliminated private insurance.<a href="#fn100" class="fn" id="ref100">[100]</a> By 2019, while running for president, she had already backed off to a plan that kept a central role for private insurers.<a href="#fn101" class="fn" id="ref101">[101]</a> By 2024, as the nominee, her campaign confirmed she no longer supported a single-payer system at all.<a href="#fn102" class="fn" id="ref102">[102]</a> That is the pattern. They run toward free healthcare in a primary, then run away from it in a general election, once the question becomes who pays.</p>
+    <p>The polling explains why. Medicare for All sounds great when you ask about it with no price tag attached. In September 2026, KFF found that 66 percent of Americans favored it, the highest share since it started asking.<a href="#fn103" class="fn" id="ref103">[103]</a> But KFF has also tested what happens when you add the catch. In its 2019 poll, support started at 56 percent and rose to 71 percent when people were told it would guarantee health insurance as a right. When they were told it would mean higher taxes, support fell to 37 percent.<a href="#fn104" class="fn" id="ref104">[104]</a> The 2026 poll found the same thing in a different form: support falls to about one-third when people hear Medicare for All could raise their taxes, and to as low as one in four when they hear it could mean delays in getting care. About six in ten adults already expect it would raise their taxes.<a href="#fn105" class="fn" id="ref105">[105]</a></p>
+    <p><span class="opinion-inline">Opinion</span> That gap is the whole story. I would bet that if you asked Americans one honest question, "Do you want free healthcare for all if it means your taxes go up?", the 66 percent would collapse just like it did in 2019. Here is why I am making that bet. Every time KFF has attached a price to Medicare for All, support has dropped well below half: to 37 percent in 2019, and to about one-third in 2026. KFF's 2026 version only told people the plan could raise their taxes. My question makes the tax increase a condition, not a possibility, which is harder to wave away. And with six in ten adults already expecting a tax hike, the voters who would hear that question are not being surprised. They are being asked to say yes to something they already suspect. I see no reason the honest version would do better than the softer ones already tested.</p>
+    <p><span class="opinion-inline">Opinion</span> The mainstream Democrats have read the same polls I just quoted. That is why every one of them pivots to the center the moment they need votes outside a deep blue district. There is no such thing as free healthcare. There is healthcare paid for by taxes, and the only real question is whose. The DSA bloc refuses to answer that question honestly, and the party's leadership refuses to ask it out loud.</p>
+    <p>And the bloc has already become a weapon for the other side. Throughout the campaign, Republicans used the DSA's platform as an attack line, linking moderate Democrats to democratic socialists to paint the whole party as extreme.<a href="#fn106" class="fn" id="ref106">[106]</a></p>
+    <p><span class="opinion-inline">Opinion</span> This is my real problem with the DSA. On the single biggest issue of this election, the war, they are on the side of the voters. Then they tie that position to an economic agenda the country has never voted for and that falls apart the moment you put a price on it. The anti-war movement deserves better than being chained to Medicare for All and abolishing ICE. Every time a voter in Pennsylvania or Arizona hears "end the war" from someone who also wants to abolish ICE, the case for ending the war gets easier to dismiss. They are right about the war and wrong about almost everything else, and the way they are packaging it makes the war harder to end, not easier. I made the longer case against their economics in <a href="https://political-hypocrites.vercel.app/current-events/an-actual-case-against-socialism" class="inline-link">An Actual Case Against Socialism</a>. This is the piece of it I did not spell out there: the money has to come from somewhere, and it comes from you.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Eight</span>
+    <h2 class="section-title">The Other Side of the Aisle</h2>
+    <p>I have spent seven sections on Democrats, so let me be clear: the Republican record on this war is worse. It is their war.</p>
+    <h3 class="subsection-title">The party that owns the war</h3>
+    <p>A Republican president launched the Iran war on February 28 without asking Congress. Through nine months of votes, the vast majority of Republicans in both chambers voted to back it and to hand their own war powers to the president.<a href="#fn107" class="fn" id="ref107">[107]</a> When four Republican senators voted in June to rein it in, Trump called them "losers" and lectured them at their own lunch the next day.<a href="#fn108" class="fn" id="ref108">[108]</a> The 92 percent figure from Section 4 belongs here too: 160 of the 174 House Republicans heading into the next Congress have taken AIPAC money directly.<a href="#fn109" class="fn" id="ref109">[109]</a> AIPAC's grip on the Republican conference is not weaker than its grip on the Democrats. It is nearly total.</p>
+    <p>The voters, though, are not where their party is. Even 51 percent of Republicans want Congress to pass legislation ending the war.<a href="#fn110" class="fn" id="ref110">[110]</a> The Republican base is ahead of the Republican Congress, and the one Republican who ran on that gap is the one the party spent a record amount to remove.</p>
+    <h3 class="subsection-title">What happened to Thomas Massie</h3>
+    <p>I covered the Massie primary in full in <a href="https://political-hypocrites.vercel.app/current-events/the-massie-primary" class="inline-link">The Massie Primary</a>, so here is the short version. In May, after seven terms, Massie lost his Republican primary to Ed Gallrein, 55 to 45.<a href="#fn111" class="fn" id="ref111">[111]</a> It was the most expensive House primary in American history, with more than $32 million spent.<a href="#fn112" class="fn" id="ref112">[112]</a> Pro-Israel groups put in more than $9 million of it.<a href="#fn113" class="fn" id="ref113">[113]</a> Trump endorsed Gallrein and called Massie the worst Republican congressman in history.<a href="#fn114" class="fn" id="ref114">[114]</a> AIPAC's super PAC had called Massie "the most anti-Israel Republican in the House."<a href="#fn115" class="fn" id="ref115">[115]</a> In his concession speech, Massie joked that it took him a while to reach his opponent to concede, because he had to find Ed Gallrein in Tel Aviv.<a href="#fn116" class="fn" id="ref116">[116]</a></p>
+    <h3 class="subsection-title">The record nobody else has</h3>
+    <p>Massie's congressional career does not end until January, and he has spent what is left of it doing what he has always done. He introduced the March war powers resolution to stop the Iran war.<a href="#fn117" class="fn" id="ref117">[117]</a> In July, he offered the amendment to strip $3.3 billion in military aid to Israel, and 103 Democrats voted with him while Hakeem Jeffries voted no.<a href="#fn118" class="fn" id="ref118">[118]</a> Alongside Marjorie Taylor Greene and Democrat Ro Khanna, he pushed the Justice Department to release all the Epstein investigation files.<a href="#fn119" class="fn" id="ref119">[119]</a> And after the midterms, he reintroduced the articles of impeachment against Defense Secretary Pete Hegseth that he had first filed in September.<a href="#fn120" class="fn" id="ref120">[120]</a></p>
+    <p>Look back at the table in Section 5. Almost nobody in either party votes the same way on war no matter who is president. Massie does. He opposed wars under Obama and under Trump, opposed aid packages under Biden and under Trump, and took on his own party's president when it cost him his seat.</p>
+    <h3 class="subsection-title">His lane to 2028</h3>
+    <p>Massie has not ruled out running for president. On "Meet the Press," he said he would not rule anything in or out.<a href="#fn121" class="fn" id="ref121">[121]</a> He has already filed paperwork that lets him keep raising money as a potential federal candidate.<a href="#fn122" class="fn" id="ref122">[122]</a> An unusual coalition of Libertarian Party operatives and MAGA defectors is trying to recruit him as the Libertarian nominee in 2028. In his primary, he raised almost $10 million and built a large online donor base.<a href="#fn123" class="fn" id="ref123">[123]</a></p>
+    <h3 class="subsection-title">Who actually voted against him</h3>
+    <p>When Massie conceded, he said voters seemed to want someone who would go along to get along, "but not the young voters."<a href="#fn124" class="fn" id="ref124">[124]</a> The polling backs him up. In the final week of the race, a Quantus Insights poll had Massie winning voters ages 26 to 35 by 72 percent to 16 percent, while voters ages 66 to 75 backed Gallrein by 62 percent to 27 percent.<a href="#fn125" class="fn" id="ref125">[125]</a> A Big Data poll the same week had Massie taking 81.5 percent of voters ages 18 to 29. Gallrein led only among voters over 65.<a href="#fn126" class="fn" id="ref126">[126]</a> Turnout in the primary jumped from about 67,000 voters in 2024 to more than 105,000, in a race where outside groups spent tens of millions to drive turnout.<a href="#fn127" class="fn" id="ref127">[127]</a> Massie did not lose the young voters in his district. He lost because the older ones showed up in force.</p>
+    <p>The same split runs through the Republican Party nationally. In April, Pew found that 84 percent of Republicans approved of how Trump was handling the war, but only 49 percent of Republicans under 30 did.<a href="#fn128" class="fn" id="ref128">[128]</a> A New York Times/Siena poll found that Republicans ages 18 to 44 opposed the war 53 percent to 39 percent. Only 33 percent of Republicans under 45 supported more aid to Israel, compared with 72 percent of those over 45.<a href="#fn129" class="fn" id="ref129">[129]</a> Across all young Americans, the Reagan National Defense Survey taken right after the midterms found 60 percent of 18- to 29-year-olds oppose sending weapons to Israel.<a href="#fn130" class="fn" id="ref130">[130]</a> Not every poll agrees. One survey of young conservatives by Schoen Cooperman Research found them more supportive of the war than their elders.<a href="#fn131" class="fn" id="ref131">[131]</a> But the weight of the evidence points the same way the Massie race did.</p>
+    <p><span class="opinion-inline">Opinion</span> Here is where I think the conventional wisdom is wrong. Today, national polls put Massie at 1 percent for the 2028 Republican nomination. JD Vance leads with 40 percent and Marco Rubio has 33 percent,<a href="#fn132" class="fn" id="ref132">[132]</a> and the post-election average has Rubio narrowly ahead of Vance.<a href="#fn133" class="fn" id="ref133">[133]</a> I am not going to pretend that is not where things stand. But a poll two years out mostly measures name recognition, and both Vance and Rubio are attached to this war. Put Massie on a debate stage next to either of them, and he is the only one who can say he opposed it from the first day. I believe he would dominate the young Republican vote, and I believe young Republicans are a much bigger share of a presidential primary than of a sleepy May primary in northern Kentucky.</p>
+    <h3 class="subsection-title">2028 could be the biggest election in American history</h3>
+    <p>Young people do not vote in midterms the way they vote for president. CIRCLE at Tufts estimates that 27 percent of Americans ages 18 to 29 voted in 2026. That was the second-highest midterm youth turnout in 30 years, and it is still barely half the 47 percent who voted in 2024, or the 50 percent in 2020.<a href="#fn134" class="fn" id="ref134">[134]</a> In the 2014 midterm, it was 13 percent.<a href="#fn135" class="fn" id="ref135">[135]</a> Part of the reason may be money. Nearly 60 percent of young people say they sometimes or often struggle to meet basic financial needs, and CIRCLE ties that hardship directly to whether they engage.<a href="#fn136" class="fn" id="ref136">[136]</a> My generation shows up when we believe the stakes are real. A presidential race with a war on the ballot is as real as it gets.</p>
+    <p>The record to beat is already high. In 2020, about two out of every three eligible Americans voted, the highest turnout rate since 1900. More votes were cast than in any American election before it.<a href="#fn137" class="fn" id="ref137">[137]</a></p>
+    <p><span class="opinion-inline">Opinion</span> If this war is still going in 2028, I think we will see the biggest turnout this country has ever had. I don't see a single group sitting it out. Not the young voters who have watched three years of war on their phones. Not the anti-war Republicans who voted for Trump to end wars and got a new one. Not the Democrats who have been told for three years that their leaders are on their side. Not the older voters who have paid for it at the gas pump. Every one of those groups will have a reason to show up, and each of them will be looking for the candidate who actually voted against the war, not the ones who only spoke against it.</p>
+    <p><span class="opinion-inline">Opinion</span> Here is the strongest argument against me, and I am not going to hide it. Massie lost his own district's Republican primary by about ten points. Trump's endorsement plus a mountain of outside money beat him in a district that had given him 76 percent of the vote two years earlier. And right now, he barely registers in national primary polling. If the Republican base would not keep him in Congress, it is fair to ask whether it would nominate him for president. That is why the Libertarian route keeps coming up, and why some see him as a spoiler rather than a winner. My answer is in the numbers above. The voters who beat him in Kentucky were the oldest and most loyal to Trump. The voters who back him are the ones who will decide 2028. You can weigh that yourself.</p>
+  </div>
+  <div class="article-section">
+    <span class="section-label">Section Nine</span>
+    <h2 class="section-title">You Decide</h2>
+    <p>I have made my case. Now I want to give you the tools to check whether I was right, because a prediction you can't check is worthless. Everything below happens on the public record, in the next two years, with dates attached. Nobody has to take my word for any of it.</p>
+    <h3 class="subsection-title">January 3, 2027: The new Congress is sworn in</h3>
+    <p>Hakeem Jeffries faces the full House vote for Speaker, needing 218 votes.<a href="#fn138" class="fn" id="ref138">[138]</a> Chuck Schumer becomes Majority Leader. From that day on, the war's funding is in Democratic hands. There is no more "Republicans control Congress." Watch what they say they will do in their first 100 days, and whether ending the war is on the list or only in the speeches.</p>
+    <h3 class="subsection-title">The war money</h3>
+    <p>The White House asked for $87.6 billion in June, including $67 billion for the Pentagon, much of it tied to the Iran war.<a href="#fn139" class="fn" id="ref139">[139]</a> Democrats said they would not rubber-stamp it.<a href="#fn140" class="fn" id="ref140">[140]</a> Watch the 2027 defense spending bills. Do they include money for the war, or for replacing what it used up? If they do, ask who wrote that bill. In January, the answer is Democrats.</p>
+    <h3 class="subsection-title">The aid to Israel</h3>
+    <p>On Election Day, Trump said the roughly $4 billion a year in military aid to Israel would be cut off at the end of the year. But the agreement behind that aid runs through September 2028, and he never explained how he would end it early.<a href="#fn141" class="fn" id="ref141">[141]</a> Watch three things. Does the aid actually stop? If it does not, does the Democratic Congress cut it, condition it, or keep it flowing? And if Trump does stop it, does Democratic leadership move to restore it?</p>
+    <h3 class="subsection-title">The next arms sale vote</h3>
+    <p>Bernie Sanders has forced the Senate to vote on blocking Israel arms sales again and again. The last time, in April, 40 of 47 Democratic senators voted to block one sale, and Schumer voted no.<a href="#fn142" class="fn" id="ref142">[142]</a> There will be another vote. When it comes, the person who runs the Senate floor will be Schumer himself. Watch whether he even brings it up, and how he votes.</p>
+    <h3 class="subsection-title">The peace deal</h3>
+    <p>A deal to end the Iran war was moving toward formal signing in late November.<a href="#fn143" class="fn" id="ref143">[143]</a> If it gets signed, watch who takes credit and whether Congress ever gets a vote on it. If it falls apart, watch whether Democrats use their new power to force the end, or go back to statements and press conferences.</p>
+    <h3 class="subsection-title">The money behind the leaders</h3>
+    <p>Every campaign files public reports with the Federal Election Commission, and anyone can read them for free through the FEC's website or ProPublica's tracker. Chuck Schumer's seat is up in 2028, and there is already open speculation that he may not run again.<a href="#fn144" class="fn" id="ref144">[144]</a> Watch where the pro-Israel network's money goes over the next two years: to Schumer, to Jeffries, and to whoever wants to replace them.</p>
+    <h3 class="subsection-title">2028</h3>
+    <p>Watch which candidates in both parties promise to end the war, and then check their record against Section 5. Watch whether Thomas Massie decides to run, and under which party. And if the war is still going, watch the turnout.</p>
+    <p><span class="opinion-inline">Opinion</span> Here is where I land. I believe Democratic leadership wants this war unresolved in 2028 more than it wants it over in 2027, because an unfinished war is a campaign and a finished one is a Republican accomplishment. I believe that because of how Schumer and Jeffries voted every time the vote was about the weapons and not about the words. But I have been wrong before, and I would love to be wrong about this. If Democrats use the power of the purse to end this war in 2027, I will write that piece too, and I will give them full credit.</p>
+    <p>You have the votes, the money, and the dates. Hold them to it.</p>
+    <p><b>You decide.</b></p>
+  </div>
+
+</div>
+
+<div class="bibliography-section">
+  <span class="bibliography-label">Notes</span>
+
+  <div class="bib-group">
+    <span class="bib-group-title">Section One: What We Voted For</span>
+    <ul class="bib-list">
+      <li id="fn1">[1] Trump victory speech, Palm Beach, Nov. 6, 2024. Jerusalem Post coverage of the victory speech (<a href="https://jpost.com/us-elections/article-827772" target="_blank" rel="noopener">jpost.com/us-elections/article-827772</a>); primary transcript: UCSB American Presidency Project, "Remarks Accepting Election as the 47th President" (<a href="https://presidency.ucsb.edu/node/375126" target="_blank" rel="noopener">presidency.ucsb.edu/node/375126</a>). <a href="#ref1" class="backref">&#8617;</a></li>
+      <li id="fn2">[2] Rudaw, "US to 'hang around' to ensure Iran 'complies' with ceasefire: Hegseth," Apr. 8, 2026 (<a href="https://rudaw.net/english/categories/world/949244" target="_blank" rel="noopener">rudaw.net/english/categories/world/949244</a>). Campaign began Feb. 28, 2026. <a href="#ref2" class="backref">&#8617;</a></li>
+      <li id="fn3">[3] Reuters via The Star, "US military says it's ready to resume Iran fighting if diplomacy fails," Apr. 8, 2026: 13 U.S. troops killed, 372 injured over the 38-day war. <a href="#ref3" class="backref">&#8617;</a></li>
+      <li id="fn4">[4] Al Jazeera, "US House votes to limit Iran war for first time since ceasefire breakdown," July 23, 2026: ceasefire broke down in early July. <a href="#ref4" class="backref">&#8617;</a></li>
+      <li id="fn5">[5] AP via Chattanooga Times Free Press, "Initial deal to end US-Iran war moves toward formal signing despite lingering questions," Nov. 28, 2026. <a href="#ref5" class="backref">&#8617;</a></li>
+      <li id="fn6">[6] CBS News, "See CBS News exit poll results for the 2026 midterm elections": Trump approval at 38 percent, lowest for a president in a midterm. <a href="#ref6" class="backref">&#8617;</a></li>
+      <li id="fn7">[7] AP Election Day poll (AP VoteCast), reported by Outlook India: around six in ten voters said using military force against Iran was the wrong decision. <a href="#ref7" class="backref">&#8617;</a></li>
+      <li id="fn8">[8] NBC News exit poll, reported by The Daily Signal, Nov. 4, 2026: 74 percent called the Iran war a crucial factor; those voters went 62 percent Democratic, 35 percent Republican. <a href="#ref8" class="backref">&#8617;</a></li>
+      <li id="fn9">[9] Fox News/LiveNOW: Peltola's win gives Democrats a 56-44 Senate majority, the largest in 16 years. <a href="#ref9" class="backref">&#8617;</a></li>
+      <li id="fn10">[10] NPR via KPBS, Nov. 18, 2026: Democrats poised to control at least 257 House seats. <a href="#ref10" class="backref">&#8617;</a></li>
+      <li id="fn11">[11] Fox 10 Phoenix: Talarico defeated Paxton and Libertarian Ted Brown, first Democrat to win statewide in Texas since 1994. <a href="#ref11" class="backref">&#8617;</a></li>
+      <li id="fn12">[12] Fox News: "Mississippi US Senate seat flips as Scott Colom tops incumbent Cindy Hyde-Smith." <a href="#ref12" class="backref">&#8617;</a></li>
+      <li id="fn13">[13] NPR, "6 DSA candidates are elected to the House in a historic night for their movement," Nov. 3-4, 2026: winners in reliably blue districts per AP race calls; the number of DSA members in the House will grow fourfold when the new Congress is seated (via WAMC). Newsweek, 2026: Alexandria Ocasio-Cortez and Rashida Tlaib are the two sitting DSA members of the House. <a href="#ref13" class="backref">&#8617;</a></li>
+      <li id="fn14">[14] Reuters/Ipsos poll, Nov. 6-9, 2026 (Jason Lange, Reuters, Nov. 10, 2026): 71 percent, including 93 percent of Democrats and 51 percent of Republicans. <a href="#ref14" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Two: The Same Faces at the Top</span>
+    <ul class="bib-list">
+      <li id="fn15">[15] AP, "Hakeem Jeffries could become the first Black House speaker after Democratic nomination," Nov. 18, 2026: 251-11; full House vote Jan. 3, 2027. <a href="#ref15" class="backref">&#8617;</a></li>
+      <li id="fn16">[16] AP, "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen," Dec. 1, 2026: 38-12 secret ballot. <a href="#ref16" class="backref">&#8617;</a></li>
+      <li id="fn17">[17] Washington Times, Aug. 7, 2015: Schumer supported the 2002 Iraq war resolution. <a href="#ref17" class="backref">&#8617;</a></li>
+      <li id="fn18">[18] AP via PBS, Aug. 6, 2015: Schumer to oppose Iran nuclear deal. Schumer statement, "My Position on the Iran Deal" (Aug. 6, 2015). <a href="#ref18" class="backref">&#8617;</a></li>
+      <li id="fn19">[19] Fox News, "Schumer blasts Trump's Iran war as failure," Apr. 8, 2026. <a href="#ref19" class="backref">&#8617;</a></li>
+      <li id="fn20">[20] Senate Democrats press release, Apr. 15, 2026: Republicans blocked the Duckworth resolution 47-52, fourth time in 47 days. <a href="#ref20" class="backref">&#8617;</a></li>
+      <li id="fn21">[21] Congressional Record, Senate, Apr. 15, 2026, pp. S1775-S1776 (Sanders floor remarks on S.J.Res. 138 and companion). <a href="#ref21" class="backref">&#8617;</a></li>
+      <li id="fn22">[22] Al Jazeera, "Senate vote on arms sale shows 'massive cracks' in US support for Israel," Apr. 16, 2026: 40 of 47 Democratic senators. <a href="#ref22" class="backref">&#8617;</a></li>
+      <li id="fn23">[23] Fox News, "Dozens of Dems flip on Israel," Apr. 16, 2026: Schumer voted against Sanders' resolutions. Senate Roll Call Vote 119-2-00080 (40-59). <a href="#ref23" class="backref">&#8617;</a></li>
+      <li id="fn24">[24] AP via WSLS, "Dozens arrested as protesters demand Schumer and Gillibrand block sale of bombs to Israel," Apr. 13, 2026. <a href="#ref24" class="backref">&#8617;</a></li>
+      <li id="fn25">[25] Reuters (Patricia Zengerle), Apr. 8, 2026: Jeffries said the House should also vote on a resolution to curb the war. <a href="#ref25" class="backref">&#8617;</a></li>
+      <li id="fn26">[26] Washington Post via Anchorage Daily News, "House vote exposes Democrats' widening divide over Israel," July 15, 2026: 103 Democrats including Pelosi and Clark; Jeffries voted no. <a href="#ref26" class="backref">&#8617;</a></li>
+      <li id="fn27">[27] Bloomberg Government, "Jeffries to Vote Against Israel Aid Proposal Dividing Democrats," July 14, 2026: letter calling the amendment "overly broad." <a href="#ref27" class="backref">&#8617;</a></li>
+      <li id="fn28">[28] Fox News, July 15, 2026: leadership declined to whip. Reuters via Express Tribune, July 16, 2026: defeated 314-104. <a href="#ref28" class="backref">&#8617;</a></li>
+      <li id="fn29">[29] Jerusalem Post, Nov. 2026 (article 914766): Jeffries called for "dramatic change" but stopped short of endorsing the Van Hollen proposal. <a href="#ref29" class="backref">&#8617;</a></li>
+      <li id="fn30">[30] American Jewish Committee, post-midterm analysis, Nov. 16, 2026 (<a href="https://ajc.org/node/9477" target="_blank" rel="noopener">ajc.org/node/9477</a>). <a href="#ref30" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Three: The Money</span>
+    <ul class="bib-list">
+      <li id="fn31">[31] FactCheck.org, "United Democracy Project," Aug. 2026: AIPAC PAC limited to $5,000 per election to a candidate committee under 2026 limits. <a href="#ref31" class="backref">&#8617;</a></li>
+      <li id="fn32">[32] Sludge, "AIPAC Gives Millions in PAC Donations to House Allies, Senators in 2026 Races," July 25, 2025: contributions overwhelmingly earmarked. <a href="#ref32" class="backref">&#8617;</a></li>
+      <li id="fn33">[33] Sludge, July 25, 2025: AIPAC PAC gave more than $55.2 million to federal candidates in 2023-2024. <a href="#ref33" class="backref">&#8617;</a></li>
+      <li id="fn34">[34] Newsweek, citing OpenSecrets (article 12679076, Nov. 2026): $49,565 AIPAC-associated (facilitated individual donations), $11,700 direct from AIPAC PAC, $314,810 broader pro-Israel category, 2025-2026. OpenSecrets cycle totals can combine more than one of a member's committees; the PAC's own limit is $5,000 per election to any single candidate committee. <a href="#ref34" class="backref">&#8617;</a></li>
+      <li id="fn35">[35] Media Bias Fact Check, summarizing Snopes (rated True), Nov. 12, 2026: approximately $1.74 million through 2024 per OpenSecrets. <a href="#ref35" class="backref">&#8617;</a></li>
+      <li id="fn36">[36] WORLD Magazine: AIPAC's top recipients 2023-2024 included Jeffries. <a href="#ref36" class="backref">&#8617;</a></li>
+      <li id="fn37">[37] Sludge, July 25, 2025: $250,000 from AIPAC PAC to Jeffries' joint fundraising committee in February, led by $15,000 earmarked donations. <a href="#ref37" class="backref">&#8617;</a></li>
+      <li id="fn38">[38] Sludge, "Jeffries Misleads on AIPAC PAC Money," Nov. 25, 2025, quoting Jeffries on WNYC's Brian Lehrer Show. <a href="#ref38" class="backref">&#8617;</a></li>
+      <li id="fn39">[39] Media Bias Fact Check, Nov. 21, 2026: "sixth borough" remark at a 2020 AIPAC event rated True. <a href="#ref39" class="backref">&#8617;</a></li>
+      <li id="fn40">[40] ProPublica Itemizer (FEC data), PAC contributions from committee C00797670 to Friends of Schumer: 33 contributions, $43,400, earliest Feb. 6, 2022. <a href="#ref40" class="backref">&#8617;</a></li>
+      <li id="fn41">[41] MintPress News, "Blood Money: The Top Ten Politicians Taking the Most Israel Lobby Cash," republished by ScheerPost, Dec. 20, 2023: Schumer at $1,725,324 from Israel lobbying groups since 1990. Of the three ranked above him, Joe Biden ($4,346,264) and Bob Menendez ($2,483,205) have since left office; Mitch McConnell ($1,953,160) remains. <a href="#ref41" class="backref">&#8617;</a></li>
+      <li id="fn42">[42] Sludge, July 25, 2025: Johnson top recipient of AIPAC PAC donations in first half of 2025, $625,000. <a href="#ref42" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Four: The House of AIPAC</span>
+    <ul class="bib-list">
+      <li id="fn43">[43] NPR, "AIPAC didn't always spend on campaigns," Aug. 13, 2026: Ken Toltz on AIPAC's rule against endorsing candidates. <a href="#ref43" class="backref">&#8617;</a></li>
+      <li id="fn44">[44] FactCheck.org, "United Democracy Project": AIPAC PAC created Dec. 15, 2021; UDP established Jan. 3, 2022. <a href="#ref44" class="backref">&#8617;</a></li>
+      <li id="fn45">[45] Responsible Statecraft, "AIPAC dumped more than $55 million into losing midterm races," Nov. 2026: 69 percent (2022) and 87 percent (2024). <a href="#ref45" class="backref">&#8617;</a></li>
+      <li id="fn46">[46] AIPAC memo, "Policy &amp; Politics: Keeping Israel Safe and Congress Pro-Israel," Nov. 7, 2024 (<a href="https://aipac.org/memos/policy-politics-congress-israel" target="_blank" rel="noopener">aipac.org/memos/policy-politics-congress-israel</a>). <a href="#ref46" class="backref">&#8617;</a></li>
+      <li id="fn47">[47] The Intercept, "AIPAC Isn't Retreating," Oct. 29, 2026, via The New Arab, Nov. 5, 2026: $53.3 million AIPAC and $66.7 million UDP. <a href="#ref47" class="backref">&#8617;</a></li>
+      <li id="fn48">[48] The Intercept, Oct. 29, 2026: spending on 333 of 473 seats. <a href="#ref48" class="backref">&#8617;</a></li>
+      <li id="fn49">[49] Responsible Statecraft, Nov. 2026: $84.1 million in decided races; $55.3 million in losing races. <a href="#ref49" class="backref">&#8617;</a></li>
+      <li id="fn50">[50] Responsible Statecraft, Nov. 2026: Michigan Senate $31.47 million; Illinois 9th $6.31 million. <a href="#ref50" class="backref">&#8617;</a></li>
+      <li id="fn51">[51] The Intercept, Oct. 29, 2026: pop-up PACs delayed donor disclosure until after the elections. <a href="#ref51" class="backref">&#8617;</a></li>
+      <li id="fn52">[52] Track AIPAC (@TrackAIPAC), X post, Dec. 2026 (<a href="https://x.com/TrackAIPAC/status/2121250229538242611" target="_blank" rel="noopener">x.com/TrackAIPAC/status/2121250229538242611</a>). Definition: direct AIPAC support in either of past two elections. Track AIPAC is an advocacy organization with its own PAC; figures attributed in text and to be spot-checked against FEC data. Projection; two races uncalled. <a href="#ref52" class="backref">&#8617;</a></li>
+      <li id="fn53">[53] TNND, "AIPAC says hundreds of pro-Israel Democrats and Republicans won in the midterm elections," Nov. 4, 2026. <a href="#ref53" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Five: The Record</span>
+    <ul class="bib-list">
+      <li id="fn54">[54] The Intercept, "Barbara Lee's Lone Vote on Sept. 14, 2001," Sept. 11, 2016: House 420-1, Senate 98-0. Public Law 107-40. <a href="#ref54" class="backref">&#8617;</a></li>
+      <li id="fn55">[55] Office of the Clerk, U.S. House, Roll Call 455, H.J.Res. 114, Oct. 10, 2002 (<a href="https://clerk.house.gov/Votes/2002455" target="_blank" rel="noopener">clerk.house.gov/Votes/2002455</a>). <a href="#ref55" class="backref">&#8617;</a></li>
+      <li id="fn56">[56] NPR, Mar. 25, 2023: Senate 77-23; one Republican no; Democrats 29-21 in favor. Senate Roll Call Vote 237, Oct. 11, 2002. <a href="#ref56" class="backref">&#8617;</a></li>
+      <li id="fn57">[57] ABC News, June 24, 2011: H.J.Res. 68 failed 123-295; 115 Democrats and 8 Republicans in favor. <a href="#ref57" class="backref">&#8617;</a></li>
+      <li id="fn58">[58] Office of the Clerk, U.S. House, Roll Call 494, H.R. 2278, June 24, 2011 (<a href="https://clerk.house.gov/evs/2011/roll494" target="_blank" rel="noopener">clerk.house.gov/evs/2011/roll494</a>). <a href="#ref58" class="backref">&#8617;</a></li>
+      <li id="fn59">[59] NPR, "Senate Panel Passes Authorization For Force Against Syria," Sept. 4, 2013: Senate Foreign Relations Committee approved the authorization 10-7, with one senator voting present. The measure never received a floor vote in either chamber. <a href="#ref59" class="backref">&#8617;</a></li>
+      <li id="fn60">[60] NPR, Sept. 17, 2014, citing NBC count: Democrats 114-85, Republicans 159-71; House 273-156. <a href="#ref60" class="backref">&#8617;</a></li>
+      <li id="fn61">[61] Reuters, Sept. 18, 2014: Senate 78-22; 10 Democrats and 12 Republicans voted no. <a href="#ref61" class="backref">&#8617;</a></li>
+      <li id="fn62">[62] CNN, Apr. 16, 2019: House 247-175 with 16 Republicans; Senate 54-46 with seven Republicans; vetoed. Arms Control Association: override failed 53-45. <a href="#ref62" class="backref">&#8617;</a></li>
+      <li id="fn63">[63] NPR, Feb. 13, 2020: Senate 55-45, eight Republicans with all Democrats. Axios, May 6, 2020: House 227-186; vetoed. <a href="#ref63" class="backref">&#8617;</a></li>
+      <li id="fn64">[64] House roll call, June 17, 2021 (summary via Wikiwand): 219 Democrats and 49 Republicans for repeal. Fox News, Mar. 29, 2023: Senate 66-30. <a href="#ref64" class="backref">&#8617;</a></li>
+      <li id="fn65">[65] PolitiFact, June 4, 2026: in June 2025 the Senate voted against advancing an Iran war powers resolution. <a href="#ref65" class="backref">&#8617;</a></li>
+      <li id="fn66">[66] Washington Times, Mar. 5, 2026: House 212-219 on Massie resolution; Senate: Paul only Republican yes, Fetterman only Democratic no. NBC News and Axios, Mar. 5, 2026: Massie and Warren Davidson the only Republican yes votes in the House; Golden, Landsman, Vargas and Cuellar the Democratic no votes. <a href="#ref66" class="backref">&#8617;</a></li>
+      <li id="fn67">[67] Senate Democrats press release, Apr. 15, 2026: 47-52, fourth time in 47 days. <a href="#ref67" class="backref">&#8617;</a></li>
+      <li id="fn68">[68] Al Jazeera, Apr. 16, 2026: 213-214. <a href="#ref68" class="backref">&#8617;</a></li>
+      <li id="fn69">[69] Washington Times, May 14, 2026: 212-212 tie; Golden only Democrat against. CBS News, May 14, 2026: Massie, Fitzpatrick and Barrett the Republican yes votes. Reuters via Arab News, May 14, 2026: Senate blocked a war powers resolution 50-49 on May 13, with three Republicans joining every Democrat but one. <a href="#ref69" class="backref">&#8617;</a></li>
+      <li id="fn70">[70] Statement of Administration Policy, H.Con.Res. 86, June 23, 2026 (UCSB American Presidency Project). Axios (2020) on concurrent resolutions lacking force of law and not going to the president. <a href="#ref70" class="backref">&#8617;</a></li>
+      <li id="fn71">[71] AP via PBS NewsHour, "Senate Republicans reject war powers resolution after Trump berates them at Capitol meeting," June 25, 2026. Boston Globe, June 25, 2026: the measure blocked June 24 ran on a separate track from the one adopted June 23; both were largely symbolic and lacked the full force of law. Dawn, June 25, 2026: blocked 50-47. <a href="#ref71" class="backref">&#8617;</a></li>
+      <li id="fn72">[72] Boston Globe, July 23, 2026: House 214-208; Senate 47-49. <a href="#ref72" class="backref">&#8617;</a></li>
+      <li id="fn73">[73] NBC News, Mar. 5, 2026: four Democrats and two Republicans crossed party lines. Axios, June 3, 2026: Golden, the one Democrat who had consistently voted against Iran war powers resolutions, voted yes. CBS News, May 14, 2026: three Republicans voted yes. Washington Examiner (p=4742505): Fetterman sided with Republicans in the Senate. <a href="#ref73" class="backref">&#8617;</a></li>
+      <li id="fn74">[74] Jurist, June 2011: House rejected authorization 123-295, then rejected defunding 180-238. <a href="#ref74" class="backref">&#8617;</a></li>
+      <li id="fn75">[75] PolitiFact, June 4, 2026: no war powers resolution has ever overcome a veto; a funding cutoff could also be vetoed. War Powers Resolution, Pub. L. 93-148, enacted Nov. 7, 1973, over President Nixon's veto. <a href="#ref75" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Six: The 2028 Incentive</span>
+    <ul class="bib-list">
+      <li id="fn76">[76] Reuters/Ipsos, Nov. 10, 2026: 71 percent, including 93 percent of Democrats and 51 percent of Republicans. <a href="#ref76" class="backref">&#8617;</a></li>
+      <li id="fn77">[77] Al Jazeera, "Poll finds US voters want government to end Iran war regardless of terms," Nov. 25, 2026: 55 percent overall, 80 percent of Democrats. <a href="#ref77" class="backref">&#8617;</a></li>
+      <li id="fn78">[78] Kyiv Post, Nov. 2024: Trump's June 2023 promise to stop the war in Ukraine "in 24 hours." <a href="#ref78" class="backref">&#8617;</a></li>
+      <li id="fn79">[79] TRT World, Nov. 6, 2024: Trump repeatedly said he would bring Israel's war on Gaza to an immediate end. <a href="#ref79" class="backref">&#8617;</a></li>
+      <li id="fn80">[80] NPR, "Israeli hostages freed, hundreds of Palestinians released, as Trump hails 'historic dawn'," Oct. 13, 2025. <a href="#ref80" class="backref">&#8617;</a></li>
+      <li id="fn81">[81] AP via Global News, Oct. 2026: previous talks made no progress on security arrangements needed to sustain a peace deal. <a href="#ref81" class="backref">&#8617;</a></li>
+      <li id="fn82">[82] Al Jazeera, "Trump says US will stop giving Israel aid after year-end," Nov. 3, 2026; Philadelphia Inquirer/New York Times, Nov. 3, 2026; JTA, Nov. 3, 2026. <a href="#ref82" class="backref">&#8617;</a></li>
+      <li id="fn83">[83] AP, Nov. 28, 2026: initial deal to end US-Iran war moving toward formal signing. <a href="#ref83" class="backref">&#8617;</a></li>
+      <li id="fn84">[84] Semafor, "Democrats face Gaza litmus test," Oct. 18, 2026. <a href="#ref84" class="backref">&#8617;</a></li>
+      <li id="fn85">[85] CNN via KVIA: Walz said Israel "it'll still be an issue" for 2028. <a href="#ref85" class="backref">&#8617;</a></li>
+      <li id="fn86">[86] AP, June 24, 2026: White House formally requested $87.6 billion, mostly for the Iran war. Military Times/Reuters, June 24, 2026: $67.15 billion for the military. CSIS, "War Costs Make Up a Third of the $87.6 Billion Supplemental Request": about one-third of the request driven directly by Iran war costs. <a href="#ref86" class="backref">&#8617;</a></li>
+      <li id="fn87">[87] AP via Las Vegas Sun, June 24, 2026: Murray quote. <a href="#ref87" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Seven: The Alternatives</span>
+    <ul class="bib-list">
+      <li id="fn88">[88] Jewish Insider, "Talarico reaffirms support for conditioning aid to Israel," Aug. 2026; Jewish Insider on Talarico's AIPAC disavowal. <a href="#ref88" class="backref">&#8617;</a></li>
+      <li id="fn89">[89] Al Jazeera, Nov. 7, 2026: Talarico won by more than 12 percentage points. Fox 10 Phoenix: first Democrat to win statewide in Texas since 1994. <a href="#ref89" class="backref">&#8617;</a></li>
+      <li id="fn90">[90] Fox News, Jan. 31, 2026: 2021 Texas House speech. Daily Caller (via AOL): Genesis Hebrew nouns quote. <a href="#ref90" class="backref">&#8617;</a></li>
+      <li id="fn91">[91] Fox News, Jan. 31, 2026: Rogan appearance and Gabriel/Mary argument. <a href="#ref91" class="backref">&#8617;</a></li>
+      <li id="fn92">[92] Fox News, June 23, 2026: "Activist Theology Podcast" quote and campaign spokesperson JT Ennis response. <a href="#ref92" class="backref">&#8617;</a></li>
+      <li id="fn93">[93] Fox News, Jan. 31, 2026: remarks on the "Politics War Room" podcast with Al Hunt and James Carville, published Jan. 30, 2026. <a href="#ref93" class="backref">&#8617;</a></li>
+      <li id="fn94">[94] Fox News, citing The Bulwark podcast, Mar. 2026. <a href="#ref94" class="backref">&#8617;</a></li>
+      <li id="fn95">[95] NPR, Nov. 3-4, 2026: six DSA-endorsed winners in reliably blue districts per AP. Newsweek, 2026: Ocasio-Cortez and Tlaib already DSA members. <a href="#ref95" class="backref">&#8617;</a></li>
+      <li id="fn96">[96] NPR, Nov. 4, 2026: DSA candidates swore off corporate and pro-Israel lobby donations, condemned the Gaza war, called for ending military aid. <a href="#ref96" class="backref">&#8617;</a></li>
+      <li id="fn97">[97] TNND, Nov. 2026: DSA co-chair Megan Romer quote. <a href="#ref97" class="backref">&#8617;</a></li>
+      <li id="fn98">[98] NPR, Nov. 3, 2026: universal healthcare and childcare, and polarizing stances such as abolishing ICE. <a href="#ref98" class="backref">&#8617;</a></li>
+      <li id="fn99">[99] Committee for a Responsible Federal Budget, "Choices for Financing Medicare for All": $25 trillion to $35 trillion over ten years; Urban Institute estimates $32 trillion to $38 trillion. <a href="#ref99" class="backref">&#8617;</a></li>
+      <li id="fn100">[100] CNN, July 31, 2024: Harris co-sponsored Sanders' bill. National Review, Aug. 2024: first Senate Democrat to back it. <a href="#ref100" class="backref">&#8617;</a></li>
+      <li id="fn101">[101] CNN via AOL, Aug. 14, 2024: Harris's 2019 plan kept a role for private insurers. <a href="#ref101" class="backref">&#8617;</a></li>
+      <li id="fn102">[102] CNN, July 31, 2024: campaign confirmed she no longer supports single-payer. <a href="#ref102" class="backref">&#8617;</a></li>
+      <li id="fn103">[103] KFF Health Tracking Poll, September 2026: 66 percent favor a national health plan. <a href="#ref103" class="backref">&#8617;</a></li>
+      <li id="fn104">[104] AP, Jan. 23, 2019 (KFF poll): 56 percent initial, 71 percent with guarantee framing, 37 percent with higher taxes. <a href="#ref104" class="backref">&#8617;</a></li>
+      <li id="fn105">[105] KFF, "Current and Historical Public Opinion on Medicare-for-All and Other National Health Plan Proposals," Oct. 6, 2026: favorability falls to about one-third when people hear it could raise taxes, and as low as one in four when they hear it could lead to delays in medical tests or treatment. KFF Health Tracking Poll, September 2026, as reported Oct. 7, 2026: 61 percent expect the amount they pay in taxes would get worse. <a href="#ref105" class="backref">&#8617;</a></li>
+      <li id="fn106">[106] NPR, Nov. 3, 2026: DSA platform became a Republican attack line. <a href="#ref106" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Eight: The Other Side of the Aisle</span>
+    <ul class="bib-list">
+      <li id="fn107">[107] Boston Globe, July 23, 2026: vast majority of Republicans in both chambers voted to back the war and cede war powers. <a href="#ref107" class="backref">&#8617;</a></li>
+      <li id="fn108">[108] AP via AJC, June 24 and 25, 2026: Trump called the Republicans "losers" and berated them at a Senate GOP luncheon the day after the June 23 vote. <a href="#ref108" class="backref">&#8617;</a></li>
+      <li id="fn109">[109] Track AIPAC, Dec. 2026 (see Section IV, note 10). <a href="#ref109" class="backref">&#8617;</a></li>
+      <li id="fn110">[110] Reuters/Ipsos, Nov. 10, 2026: 51 percent of Republicans. <a href="#ref110" class="backref">&#8617;</a></li>
+      <li id="fn111">[111] AP via Washington Times, May 19, 2026: Gallrein led 55 percent to 45 percent with 95 percent of the vote counted (54.4 to 45.6 at the AP call). Responsible Statecraft, May 2026. <a href="#ref111" class="backref">&#8617;</a></li>
+      <li id="fn112">[112] The Intercept, May 19, 2026: overall spending reached $32 million, most expensive House primary in history. <a href="#ref112" class="backref">&#8617;</a></li>
+      <li id="fn113">[113] Newsweek, May 2026: by May 17, ad spending exceeded $32 million; pro-Israel groups more than $9 million against Massie. <a href="#ref113" class="backref">&#8617;</a></li>
+      <li id="fn114">[114] Signal SCV, May 2026: Trump's "worst Republican congressman in history" quote. <a href="#ref114" class="backref">&#8617;</a></li>
+      <li id="fn115">[115] Ynet, May 2026: UDP called Massie "the most anti-Israel Republican in the House." <a href="#ref115" class="backref">&#8617;</a></li>
+      <li id="fn116">[116] Washington Examiner, May 19, 2026: concession speech quote. <a href="#ref116" class="backref">&#8617;</a></li>
+      <li id="fn117">[117] Washington Times, Mar. 5, 2026: resolution introduced by Massie. <a href="#ref117" class="backref">&#8617;</a></li>
+      <li id="fn118">[118] Bloomberg Government, July 15, 2026: 103 Democrats voted with Massie. Anchorage Daily News: Jeffries voted against. <a href="#ref118" class="backref">&#8617;</a></li>
+      <li id="fn119">[119] NBC News, May 2026: Massie, Greene and Khanna called on DOJ to release the Epstein files. <a href="#ref119" class="backref">&#8617;</a></li>
+      <li id="fn120">[120] NPR, Sept. 15, 2026: Massie first introduced articles of impeachment against Hegseth. Axios, Nov. 9, 2026: Massie reintroduced the articles after the House recess. <a href="#ref120" class="backref">&#8617;</a></li>
+      <li id="fn121">[121] NBC News, May 2026: "I will not rule out anything, and right now I'm not going to rule in anything." <a href="#ref121" class="backref">&#8617;</a></li>
+      <li id="fn122">[122] NBC News, May 2026: FEC paperwork for 2028. <a href="#ref122" class="backref">&#8617;</a></li>
+      <li id="fn123">[123] Axios, "MAGA castoffs plot 2028 spoiler bid," Nov. 8, 2026. <a href="#ref123" class="backref">&#8617;</a></li>
+      <li id="fn124">[124] AP via PBS NewsHour, May 19, 2026: Massie's "but not the young voters" remark. <a href="#ref124" class="backref">&#8617;</a></li>
+      <li id="fn125">[125] Daily Caller, May 20, 2026, citing Quantus Insights poll of May 13 (pre-election poll, not an exit poll). <a href="#ref125" class="backref">&#8617;</a></li>
+      <li id="fn126">[126] BizPac Review, May 20, 2026, citing Big Data Poll (pre-election poll, not an exit poll). <a href="#ref126" class="backref">&#8617;</a></li>
+      <li id="fn127">[127] Turnout figures from "The Massie Primary" (Political Hypocrites): 66,874 to 105,361. <a href="#ref127" class="backref">&#8617;</a></li>
+      <li id="fn128">[128] Pew Research Center via PBS NewsHour, Apr. 3, 2026: 84 percent of Republicans versus 49 percent ages 18 to 29. <a href="#ref128" class="backref">&#8617;</a></li>
+      <li id="fn129">[129] New York Times/Siena, 2026, as summarized by NatPop Substack. <a href="#ref129" class="backref">&#8617;</a></li>
+      <li id="fn130">[130] Reagan National Defense Survey, Nov. 4-12, 2026, via Times of Israel: 60 percent of 18 to 29 year olds oppose sending weapons to Israel. <a href="#ref130" class="backref">&#8617;</a></li>
+      <li id="fn131">[131] Schoen Cooperman Research, op-ed in The Hill (via AOL), 2026. <a href="#ref131" class="backref">&#8617;</a></li>
+      <li id="fn132">[132] Economist/YouGov, Nov. 9-11, 2026: Vance 40, Rubio 33, DeSantis 14, Haley 1, Massie 1. <a href="#ref132" class="backref">&#8617;</a></li>
+      <li id="fn133">[133] Washington Examiner, Nov. 2026: RealClearPolitics average Rubio 35.4, Vance 34.0. <a href="#ref133" class="backref">&#8617;</a></li>
+      <li id="fn134">[134] CIRCLE (Tufts), 2026 election estimate: 27 percent; CIRCLE, "25 Things We Learned About Young Voters": 47 percent (2024), 50 percent (2020). <a href="#ref134" class="backref">&#8617;</a></li>
+      <li id="fn135">[135] CIRCLE via Cobb County Courier, Nov. 2026: 28 percent (2018), 13 percent (2014). <a href="#ref135" class="backref">&#8617;</a></li>
+      <li id="fn136">[136] CIRCLE, "Young People's Finances and Overall Well-Being Are Key to Their Political Engagement." <a href="#ref136" class="backref">&#8617;</a></li>
+      <li id="fn137">[137] NPR via WGBH, Nov. 25, 2020: most votes cast in U.S. history; 66.5 percent turnout, highest since 1900 (U.S. Elections Project). <a href="#ref137" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Section Nine: You Decide</span>
+    <ul class="bib-list">
+      <li id="fn138">[138] AP, Nov. 18, 2026: full House vote Jan. 3, 2027; simple majority of 218 needed. <a href="#ref138" class="backref">&#8617;</a></li>
+      <li id="fn139">[139] AP, June 24, 2026: $87.6 billion supplemental request. Military Times/Reuters, June 24, 2026: $67.15 billion for the military. <a href="#ref139" class="backref">&#8617;</a></li>
+      <li id="fn140">[140] AP via Las Vegas Sun, June 24, 2026: Murray quote. <a href="#ref140" class="backref">&#8617;</a></li>
+      <li id="fn141">[141] Reuters via News Tribune, Nov. 4, 2026: memorandum providing $3.8 billion a year does not expire until September 2028. <a href="#ref141" class="backref">&#8617;</a></li>
+      <li id="fn142">[142] Senate Roll Call Vote 119-2-00080 (40-59); Fox News, Apr. 16, 2026. <a href="#ref142" class="backref">&#8617;</a></li>
+      <li id="fn143">[143] AP, Nov. 28, 2026. <a href="#ref143" class="backref">&#8617;</a></li>
+      <li id="fn144">[144] AP via MPR News, Dec. 1, 2026: speculation Schumer could decide not to run for reelection in 2028. <a href="#ref144" class="backref">&#8617;</a></li>
+    </ul>
+  </div>
+
+  <span class="bibliography-label">Bibliography</span>
+
+  <div class="bib-group">
+    <span class="bib-group-title">Government and primary records</span>
+    <ul class="bib-list">
+      <li>Office of the Clerk, U.S. House of Representatives: Roll Call 455 (Oct. 10, 2002); Roll Call 494 (June 24, 2011).</li>
+      <li>U.S. Senate roll call votes: Vote 237 (Oct. 11, 2002); Vote 119-2-00080 and 119-2-00081 (Apr. 15, 2026).</li>
+      <li>Congressional Record, Senate, Apr. 15, 2026, pp. S1775-S1776.</li>
+      <li>Statement of Administration Policy, H.Con.Res. 86, June 23, 2026 (UCSB American Presidency Project).</li>
+      <li>UCSB American Presidency Project, Trump remarks accepting election, Nov. 6, 2024.</li>
+      <li>Senate Democrats press releases and Leader Schumer floor remarks, 2026 (<a href="https://democrats.senate.gov" target="_blank" rel="noopener">democrats.senate.gov</a>).</li>
+      <li>Federal Election Commission filings via ProPublica Itemizer (<a href="https://projects.propublica.org/itemizer" target="_blank" rel="noopener">projects.propublica.org/itemizer</a>).</li>
+      <li>AIPAC memo, Nov. 7, 2024 (<a href="https://aipac.org" target="_blank" rel="noopener">aipac.org</a>).</li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Partner outlets</span>
+    <ul class="bib-list">
+      <li>The Intercept: "AIPAC Isn't Retreating" (Oct. 29, 2026); Massie primary coverage (May 19, 2026); Barbara Lee (Sept. 11, 2016); pro-Palestine spending (Nov. 16, 2026); Democratic voters and Israel (June 4, 2026).</li>
+      <li>ProPublica Itemizer (FEC data).</li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Wire services and straight news</span>
+    <ul class="bib-list">
+      <li>Associated Press (via PBS, NPR member stations, Las Vegas Sun, AJC, WSLS, Global News, Chattanooga Times Free Press).</li>
+      <li>Reuters (via Fortune, Yahoo, Express Tribune, The Star, News Tribune, BusinessDay).</li>
+      <li>NPR; CBS News; ABC News; NBC News; CNN; Fox News; Washington Times; Washington Examiner; Boston Globe; Newsweek; Axios; Bloomberg Government; Politico; Semafor; Washington Post (via Anchorage Daily News); Philadelphia Inquirer; Military Times; Defense News.</li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Polling and research</span>
+    <ul class="bib-list">
+      <li>Reuters/Ipsos (Nov. 6-9, 2026); CBS News exit poll; NBC News exit poll; AP VoteCast; Economist/YouGov (Nov. 9-11, 2026); Pew Research Center; New York Times/Siena; Reagan National Defense Survey (Nov. 2026); Reagan Institute Summer Survey (2026); KFF Health Tracking Poll (Jan. 2019, Sept. 2026); Quantus Insights; Big Data Poll; Schoen Cooperman Research.</li>
+      <li>CIRCLE, Tufts University (2026 election estimates; youth finances research; 25 Things We Learned About Young Voters).</li>
+      <li>Committee for a Responsible Federal Budget, "Choices for Financing Medicare for All"; Urban Institute estimates.</li>
+      <li>U.S. Elections Project (via NPR/WGBH).</li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Campaign finance and accountability trackers</span>
+    <ul class="bib-list">
+      <li>OpenSecrets (via Newsweek and Snopes/Media Bias Fact Check); FactCheck.org; PolitiFact; Sludge (<a href="https://readsludge.com" target="_blank" rel="noopener">readsludge.com</a>); Track AIPAC (advocacy organization; figures attributed).</li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Pro-Israel and Israeli outlets (perspective)</span>
+    <ul class="bib-list">
+      <li>Jewish Insider; American Jewish Committee; Jerusalem Post; Times of Israel; JTA; Ynet; JNS.</li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">International and critical outlets (attributed)</span>
+    <ul class="bib-list">
+      <li>Al Jazeera; Al-Monitor; The New Arab; Responsible Statecraft; Common Dreams; ScheerPost; Rudaw; TRT World; Kyiv Post.</li>
+    </ul>
+  </div>
+  <div class="bib-group">
+    <span class="bib-group-title">Political Hypocrites (linked)</span>
+    <ul class="bib-list">
+      <li>"The Massie Primary" (<a href="https://political-hypocrites.vercel.app/current-events/the-massie-primary" target="_blank" rel="noopener">political-hypocrites.vercel.app/current-events/the-massie-primary</a>).</li>
+      <li>"An Actual Case Against Socialism" (<a href="https://political-hypocrites.vercel.app/current-events/an-actual-case-against-socialism" target="_blank" rel="noopener">political-hypocrites.vercel.app/current-events/an-actual-case-against-socialism</a>).</li>
+    </ul>
+  </div>
+
+</div>
+
+<footer>
+  <span class="footer-copy">&copy; 2026 PoliticalHypocrites.us. All data sourced from public records.</span>
+  <p class="footer-note">United Above to Distract Below. Nonpartisan. Democrats and Republicans held equally accountable. Not affiliated with any party, PAC, or candidate.</p>
+</footer>
+<div class="bottom-rule"></div>
+
+</body>
+</html>

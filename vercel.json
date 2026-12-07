@@ -6,6 +6,7 @@
     { "source": "/current-events", "destination": "/current-events.html" },
     { "source": "/presidents", "destination": "/presidents.html" },
     { "source": "/opinions", "destination": "/opinions.html" },
+    { "source": "/opinions/a-war-to-run-on", "destination": "/a-war-to-run-on.html" },
     { "source": "/presidents/george-washington", "destination": "/george-washington.html" },
     { "source": "/presidents/john-adams", "destination": "/john-adams.html" },
     { "source": "/current-events/why-republicans-are-really-going-to-lose", "destination": "/why-republicans-are-really-going-to-lose.html" },
