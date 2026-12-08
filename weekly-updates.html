@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Updates | Political Hypocrites</title>
+  <meta name="description" content="The week in Washington, every week: the stories that matter, my take on the biggest ones, and what to watch next." />
+  <meta property="og:title" content="Weekly Updates | Political Hypocrites" />
+  <meta property="og:description" content="The week in Washington, every week: the stories that matter, my take on the biggest ones, and what to watch next." />
+  <meta property="og:url" content="https://politicalhypocrites.us/weekly-updates" />
+  <meta property="og:image" content="https://politicalhypocrites.us/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --red: #B91C1C; --blue: #1D3A6B; --ink: #F5EDD8; --ink2: #EDE0C4;
+      --rule: rgba(0,0,0,0.10); --text: #1A0F05;
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--ink); color: var(--text); font-family: 'Source Serif 4', Georgia, serif; min-height: 100vh; }
+    .top-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.1rem 3rem; border-bottom: 1px solid var(--rule); gap: 1rem; flex-wrap: wrap;
+    }
+    .nav-left { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: rgba(20,10,5,0.38); letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; }
+    .nav-left:hover { color: var(--text); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a {
+      font-family: 'Space Mono', monospace; font-size: 0.62rem; text-decoration: none;
+      color: rgba(20,10,5,0.45); letter-spacing: 0.1em; text-transform: uppercase;
+      transition: color 0.2s; position: relative;
+    }
+    .nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--red); transition: width 0.25s ease; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+    .page-header {
+      max-width: 900px; margin: 0 auto; padding: 4.5rem 3rem 3rem;
+      border-bottom: 1px solid var(--rule);
+      display: grid; grid-template-columns: 160px 1fr; gap: 2.5rem; align-items: center;
+    }
+    .logo { width: 160px; aspect-ratio: 2 / 3; overflow: hidden; border: 1px solid var(--rule); box-shadow: 0 10px 30px rgba(20,10,5,0.12); }
+    .logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .page-label { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); display: block; margin-bottom: 1.2rem; }
+    .page-title { font-family: 'Playfair Display', serif; font-weight: 900; font-size: clamp(2.5rem, 6vw, 4rem); line-height: 0.92; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
+    .page-title span { color: #f87171; font-style: italic; display: block; }
+    .page-desc { font-size: 0.92rem; line-height: 1.75; color: rgba(20,10,5,0.50); max-width: 460px; font-weight: 300; font-style: italic; }
+
+    .notice { max-width: 900px; margin: 2.5rem auto 0; padding: 0 3rem; }
+    .notice-inner { border-left: 3px solid rgba(0,0,0,0.12); padding: 0.9rem 1.3rem; background: rgba(0,0,0,0.04); }
+    .notice-inner p { font-size: 0.8rem; line-height: 1.65; color: rgba(20,10,5,0.45); font-style: italic; }
+    .notice-inner strong { color: rgba(20,10,5,0.65); font-style: normal; }
+
+    .cards-section { max-width: 900px; margin: 0 auto; padding: 3rem 3rem 1rem; }
+    .cards-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .article-card {
+      background: var(--ink2); border: 1px solid var(--rule); padding: 2.2rem 2.2rem 2rem;
+      text-decoration: none; color: var(--text); display: flex; flex-direction: column;
+      position: relative; overflow: hidden; transition: background 0.25s, border-color 0.25s;
+    }
+    .article-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
+    .article-card:hover { background: #E5D4AC; border-color: rgba(20,10,5,0.18); }
+    .article-card:hover::after { transform: scaleX(1); }
+    .card-label { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); margin-bottom: 1rem; display: block; }
+    .card-title { font-family: 'Playfair Display', serif; font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 700; line-height: 1.25; margin-bottom: 0.6rem; }
+    .card-subtitle { font-family: 'Playfair Display', serif; font-size: 0.85rem; font-style: italic; color: rgba(20,10,5,0.45); line-height: 1.5; margin-bottom: 1rem; }
+    .card-list { list-style: none; margin-bottom: 1.6rem; }
+    .card-list li { font-size: 0.82rem; line-height: 1.6; color: rgba(20,10,5,0.55); font-weight: 300; padding: 0.35rem 0 0.35rem 1rem; border-bottom: 1px solid var(--rule); position: relative; }
+    .card-list li::before { content: ''; position: absolute; left: 0; top: 0.85rem; width: 5px; height: 5px; background: var(--red); }
+    .card-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+    .card-date { font-family: 'Space Mono', monospace; font-size: 0.52rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(20,10,5,0.35); }
+    .card-read { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(20,10,5,0.45); display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+    .article-card:hover .card-read { color: var(--text); }
+    .card-read::after { content: '→'; transition: transform 0.2s; }
+    .article-card:hover .card-read::after { transform: translateX(3px); }
+
+    .signup { max-width: 900px; margin: 3rem auto 0; padding: 0 3rem; }
+    .signup-inner { border: 1px solid var(--rule); background: var(--ink2); padding: 3rem; position: relative; text-align: center; }
+    .signup-inner::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+    .signup-title { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.7rem; margin-bottom: 0.6rem; }
+    .signup-text { font-size: 0.92rem; line-height: 1.75; color: rgba(20,10,5,0.55); max-width: 480px; margin: 0 auto 1.6rem; font-weight: 300; }
+    .signup-form { display: flex; max-width: 440px; margin: 0 auto; border: 1px solid rgba(0,0,0,0.14); background: rgba(0,0,0,0.04); }
+    .signup-form:focus-within { border-color: rgba(20,10,5,0.38); }
+    .signup-form input { flex: 1; padding: 0.85rem 1rem; background: transparent; border: none; outline: none; color: var(--text); font-family: 'Source Serif 4', serif; font-size: 0.88rem; min-width: 0; }
+    .signup-form input::placeholder { color: rgba(20,10,5,0.30); font-style: italic; }
+    .signup-form button { padding: 0.85rem 1.3rem; background: var(--red); color: #fff; border: none; cursor: pointer; font-family: 'Space Mono', monospace; font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; white-space: nowrap; }
+    .signup-form button:hover { background: #991b1b; }
+    .signup-note { font-family: 'Space Mono', monospace; font-size: 0.52rem; color: rgba(20,10,5,0.35); margin-top: 0.6rem; letter-spacing: 0.06em; }
+
+    footer { background: #DFD0A8; border-top: 1px solid var(--rule); padding: 2rem 3rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 5rem; }
+    .footer-copy { font-family: 'Space Mono', monospace; font-size: 0.57rem; color: rgba(20,10,5,0.35); letter-spacing: 0.06em; }
+    .footer-note { font-size: 0.7rem; color: rgba(20,10,5,0.35); font-style: italic; max-width: 400px; text-align: right; line-height: 1.6; }
+    .bottom-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--red) 50%, var(--blue) 50%); }
+
+    @media (max-width: 720px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links { gap: 1.1rem; }
+      .page-header { grid-template-columns: 1fr; padding: 3rem 1.5rem 2rem; gap: 1.5rem; }
+      .logo { width: 100%; aspect-ratio: 16 / 9; }
+      .logo img { object-position: 50% 42%; }
+      .notice, .cards-section, .signup { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .signup-inner { padding: 2.2rem 1.4rem; }
+      .signup-form { flex-direction: column; }
+      footer { flex-direction: column; align-items: flex-start; }
+      .footer-note { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-rule"></div>
+
+<nav>
+  <a href="/" class="nav-left">Political Hypocrites</a>
+  <ul class="nav-links">
+    <li><a href="/investigations">Investigations</a></li>
+    <li><a href="/current-events">Current Events</a></li>
+    <li><a href="/presidents">Presidents</a></li>
+    <li><a href="/opinions">Opinions</a></li>
+    <li><a href="/weekly-updates" class="active">Weekly Updates</a></li>
+    <li><a href="/about">About</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="logo"><img src="/logo.png" alt="Political Hypocrites logo: a blue hand and a red hand shaking above two divided crowds" /></div>
+  <div>
+    <span class="page-label">Weekly Updates</span>
+    <h1 class="page-title">The Week in <span>Washington</span></h1>
+    <p class="page-desc">Every week: the stories that matter, my take on the biggest ones, and what to watch next. When a full investigation can't wait, this is where the record keeps moving.</p>
+  </div>
+</div>
+
+<div class="notice">
+  <div class="notice-inner">
+    <p><strong>How to read these:</strong> Reported facts are sourced in every update. My views are marked Opinion, and my calls on what happens next are marked Prediction so you can hold me to them.</p>
+  </div>
+</div>
+
+<div class="cards-section">
+  <div class="cards-grid">
+
+    <a href="/weekly-updates/week-of-nov-30-2026" class="article-card">
+      <span class="card-label">Weekly Update</span>
+      <h2 class="card-title">Week of November 30, 2026</h2>
+      <p class="card-subtitle">Nov. 30 to Dec. 6, 2026</p>
+      <ul class="card-list">
+        <li>Congress finally reaches for the purse strings on Iran</li>
+        <li>A stock ban with a back door</li>
+        <li>Four votes against the Epstein victims</li>
+        <li>Why Schumer fought for a job he's leaving</li>
+        <li>Rubio says one thing in Brussels</li>
+      </ul>
+      <div class="card-footer">
+        <span class="card-date">December 7, 2026</span>
+        <span class="card-read">Read update</span>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<div class="signup">
+  <div class="signup-inner">
+    <h2 class="signup-title">Get the Weekly Update by email</h2>
+    <p class="signup-text">One email a week with the stories that matter, what I think about them, and what to watch next.</p>
+    <div class="signup-form">
+      <input type="email" id="email-input" placeholder="your@email.com" autocomplete="off" />
+      <button type="button" id="signup-btn">Sign Me Up</button>
+    </div>
+    <p class="signup-note" id="signup-note">No spam. Just the record.</p>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-copy">© 2026 PoliticalHypocrites.us. All data sourced from public records.</span>
+  <p class="footer-note">Nonpartisan. Democrats and Republicans held equally accountable. Not affiliated with any party, PAC, or candidate.</p>
+</footer>
+<div class="bottom-rule"></div>
+
+<script>
+  var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwg9mCKnTspTcGlJ3hTO5KQ6OlhOYrFyX6G8A2Bjk65y7qGzP0hTDfh6G3uKnUxDZS2RA/exec';
+  document.getElementById('signup-btn').addEventListener('click', async function () {
+    var input = document.getElementById('email-input');
+    var note = document.getElementById('signup-note');
+    var email = input.value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      note.textContent = 'Please enter a valid email.'; note.style.color = '#B91C1C'; return;
+    }
+    var btn = this; btn.textContent = '...'; btn.disabled = true;
+    try {
+      var fd = new FormData(); fd.append('email', email); fd.append('source', 'weekly-update');
+      await fetch(APPS_SCRIPT_URL, { method: 'POST', body: fd, mode: 'no-cors' });
+      input.value = ''; note.textContent = "You're on the list."; note.style.color = '#1D3A6B';
+    } catch (e) {
+      note.textContent = 'Something went wrong. Try again.'; note.style.color = '#B91C1C';
+    } finally {
+      btn.textContent = 'Sign Me Up'; btn.disabled = false;
+    }
+  });
+</script>
+
+</body>
+</html>

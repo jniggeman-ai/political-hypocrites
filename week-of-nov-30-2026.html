@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Update: Week of November 30, 2026 | Political Hypocrites</title>
+  <meta name="description" content="The week in Washington, Nov. 30 to Dec. 6, 2026: Iran war money in the shutdown fight, a stock ban with a back door, four votes against Epstein victims, Schumer's exit, and Rubio's private doubts." />
+  <meta property="og:title" content="Weekly Update: Week of November 30, 2026 | Political Hypocrites" />
+  <meta property="og:description" content="Iran war money, a stock ban with a back door, four votes against Epstein victims, Schumer's exit, and Rubio's private doubts." />
+  <meta property="og:url" content="https://politicalhypocrites.us/weekly-updates/week-of-nov-30-2026" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://politicalhypocrites.us/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Weekly Update: Week of November 30, 2026 | Political Hypocrites" />
+  <meta name="twitter:description" content="Iran war money, a stock ban with a back door, four votes against Epstein victims, Schumer's exit, and Rubio's private doubts." />
+  <meta name="twitter:image" content="https://politicalhypocrites.us/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --red: #B91C1C;
+      --blue: #1D3A6B;
+      --ink: #F5EDD8;
+      --ink2: #EDE0C4;
+      --rule: rgba(0,0,0,0.10);
+      --text: #1A0F05;
+      --body: rgba(20,10,5,0.78);
+      --muted: rgba(20,10,5,0.45);
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--ink); color: var(--text);
+      font-family: 'Source Serif 4', Georgia, serif; min-height: 100vh;
+    }
+    a { color: inherit; }
+    .top-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+
+    /* NAV */
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.1rem 3rem; border-bottom: 1px solid var(--rule); gap: 1rem; flex-wrap: wrap;
+    }
+    .nav-left {
+      font-family: 'Space Mono', monospace; font-size: 0.58rem;
+      color: rgba(20,10,5,0.38); letter-spacing: 0.12em;
+      text-transform: uppercase; text-decoration: none;
+    }
+    .nav-left:hover { color: var(--text); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a {
+      font-family: 'Space Mono', monospace; font-size: 0.62rem;
+      text-decoration: none; color: rgba(20,10,5,0.45);
+      letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -3px; left: 0;
+      width: 0; height: 1px; background: var(--red); transition: width 0.25s ease;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+    /* MASTHEAD */
+    .masthead {
+      max-width: 900px; margin: 0 auto; padding: 4rem 3rem 2.5rem;
+      display: grid; grid-template-columns: 190px 1fr; gap: 2.5rem; align-items: center;
+    }
+    .masthead-logo {
+      width: 190px; aspect-ratio: 2 / 3; overflow: hidden;
+      border: 1px solid var(--rule); box-shadow: 0 10px 30px rgba(20,10,5,0.12);
+      background: #fff;
+    }
+    .masthead-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .breadcrumb {
+      font-family: 'Space Mono', monospace; font-size: 0.55rem;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      color: rgba(20,10,5,0.32); margin-bottom: 1.4rem;
+      display: flex; align-items: center; gap: 0.6rem;
+    }
+    .breadcrumb a { text-decoration: none; color: rgba(20,10,5,0.32); }
+    .breadcrumb a:hover { color: var(--text); }
+    .page-label {
+      font-family: 'Space Mono', monospace; font-size: 0.58rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--red); display: block; margin-bottom: 1rem;
+    }
+    .page-title {
+      font-family: 'Playfair Display', serif; font-weight: 900;
+      font-size: clamp(2.4rem, 6vw, 3.8rem); line-height: 0.95;
+      letter-spacing: -0.02em; margin-bottom: 1rem;
+    }
+    .page-title .blue { color: var(--blue); display: block; }
+    .page-title .red { color: var(--red); font-style: italic; display: block; }
+    .page-dek {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 1.05rem; line-height: 1.55; color: rgba(20,10,5,0.55);
+    }
+
+    .meta-bar {
+      max-width: 900px; margin: 0 auto; padding: 0 3rem;
+    }
+    .meta-inner {
+      display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;
+      padding: 1.1rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+    }
+    .meta-item {
+      font-family: 'Space Mono', monospace; font-size: 0.56rem;
+      letter-spacing: 0.12em; text-transform: uppercase; color: rgba(20,10,5,0.35);
+    }
+    .meta-item strong { color: rgba(20,10,5,0.62); font-weight: 400; }
+    .share-btn {
+      font-family: 'Space Mono', monospace; font-size: 0.56rem;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: rgba(20,10,5,0.55); text-decoration: none;
+      border: 1px solid var(--rule); padding: 0.4rem 0.8rem;
+      transition: all 0.2s; white-space: nowrap; background: transparent; cursor: pointer;
+    }
+    .share-btn:hover { color: var(--text); border-color: rgba(20,10,5,0.38); }
+    .meta-inner .share-btn { margin-left: auto; }
+
+    /* LABEL KEY */
+    .key {
+      max-width: 900px; margin: 2rem auto 0; padding: 0 3rem;
+    }
+    .key-inner {
+      border-left: 3px solid rgba(0,0,0,0.12); background: rgba(0,0,0,0.04);
+      padding: 0.95rem 1.3rem; font-size: 0.8rem; line-height: 1.7;
+      color: rgba(20,10,5,0.50); font-style: italic;
+    }
+    .key-inner .badge { font-style: normal; }
+
+    /* BADGES */
+    .badge {
+      display: inline-block; font-family: 'Space Mono', monospace;
+      font-size: 0.56rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; padding: 0.2rem 0.5rem; margin-right: 0.45rem;
+      vertical-align: 0.12em; line-height: 1.3;
+    }
+    .badge.op { background: var(--red); color: #fff; }
+    .badge.pred { border: 1.5px solid var(--red); color: var(--red); background: rgba(185,28,28,0.06); }
+
+    /* CONTENTS + FILTERS */
+    .toolbar {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(245,237,216,0.96); backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--rule); margin-top: 2.5rem;
+    }
+    .toolbar-inner {
+      max-width: 900px; margin: 0 auto; padding: 0.8rem 3rem;
+      display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;
+    }
+    .toolbar-label {
+      font-family: 'Space Mono', monospace; font-size: 0.52rem;
+      letter-spacing: 0.16em; text-transform: uppercase; color: rgba(20,10,5,0.35);
+      margin-right: 0.4rem;
+    }
+    .chip {
+      font-family: 'Space Mono', monospace; font-size: 0.56rem;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      border: 1px solid rgba(20,10,5,0.18); background: transparent;
+      color: rgba(20,10,5,0.60); padding: 0.4rem 0.7rem; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip:hover { border-color: rgba(20,10,5,0.45); color: var(--text); }
+    .chip.on { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .chip .count { opacity: 0.6; margin-left: 0.3rem; }
+
+    .contents {
+      max-width: 900px; margin: 0 auto; padding: 2.5rem 3rem 0;
+    }
+    .contents ol { list-style: none; counter-reset: c; border-top: 1px solid var(--rule); }
+    .contents li { counter-increment: c; border-bottom: 1px solid var(--rule); }
+    .contents a {
+      display: flex; gap: 1rem; align-items: baseline; padding: 0.8rem 0;
+      text-decoration: none; transition: padding 0.2s, color 0.2s;
+    }
+    .contents a::before {
+      content: counter(c, decimal-leading-zero);
+      font-family: 'Space Mono', monospace; font-size: 0.6rem; color: var(--red);
+    }
+    .contents a:hover { padding-left: 0.4rem; }
+    .contents .t { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.05rem; }
+    .contents .s { font-size: 0.8rem; color: var(--muted); font-style: italic; margin-left: auto; text-align: right; }
+
+    /* SECTIONS */
+    .section { max-width: 900px; margin: 0 auto; padding: 3.5rem 3rem 0; }
+    .section-divider {
+      display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;
+    }
+    .section-divider::before, .section-divider::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+    .section-divider span {
+      font-family: 'Space Mono', monospace; font-size: 0.6rem;
+      letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); white-space: nowrap;
+    }
+
+    /* HARD HITTER CARDS */
+    .hh {
+      background: var(--ink2); border: 1px solid var(--rule);
+      margin-bottom: 1.6rem; position: relative; scroll-margin-top: 80px;
+    }
+    .hh::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red);
+    }
+    .hh-head { padding: 2rem 2.2rem 0; }
+    .hh-tags { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.9rem; }
+    .tag {
+      font-family: 'Space Mono', monospace; font-size: 0.52rem;
+      letter-spacing: 0.16em; text-transform: uppercase; color: rgba(20,10,5,0.42);
+    }
+    .tag.num { color: var(--red); }
+    .hh-title {
+      font-family: 'Playfair Display', serif; font-weight: 900;
+      font-size: clamp(1.35rem, 2.6vw, 1.75rem); line-height: 1.2; margin-bottom: 1.3rem;
+    }
+    .hh-body { padding: 0 2.2rem 1.6rem; }
+    .block-label {
+      font-family: 'Space Mono', monospace; font-size: 0.55rem;
+      letter-spacing: 0.18em; text-transform: uppercase; color: rgba(20,10,5,0.40);
+      display: block; margin-bottom: 0.5rem;
+    }
+    .facts p, .take p {
+      font-size: 0.98rem; line-height: 1.85; color: var(--body); font-weight: 300;
+    }
+    .facts { margin-bottom: 1.4rem; }
+    .take {
+      border-top: 1px dashed rgba(185,28,28,0.35); padding-top: 1.2rem;
+    }
+    .take p { color: var(--text); font-weight: 400; }
+    .take p + p { margin-top: 0.9rem; }
+    .take a, .facts a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    .names {
+      margin: 1rem 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem;
+    }
+    .name {
+      background: var(--ink); border: 1px solid rgba(185,28,28,0.25);
+      padding: 0.75rem 0.9rem;
+    }
+    .name b { font-family: 'Playfair Display', serif; font-size: 1rem; display: block; }
+    .name span { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); }
+    .vote-tally {
+      display: flex; height: 10px; margin: 0.4rem 0 0.4rem; border: 1px solid var(--rule); overflow: hidden;
+    }
+    .vote-tally .yes { background: var(--blue); }
+    .vote-tally .no { background: var(--red); }
+    .tally-legend { font-family: 'Space Mono', monospace; font-size: 0.52rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(20,10,5,0.45); display: flex; justify-content: space-between; }
+
+    .hh-foot {
+      display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;
+      padding: 1rem 2.2rem; border-top: 1px solid var(--rule); background: rgba(0,0,0,0.025);
+    }
+    .toggle-sources {
+      font-family: 'Space Mono', monospace; font-size: 0.56rem;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      background: none; border: none; cursor: pointer; color: rgba(20,10,5,0.55);
+      padding: 0.4rem 0; display: inline-flex; align-items: center; gap: 0.4rem;
+    }
+    .toggle-sources:hover { color: var(--text); }
+    .toggle-sources .arrow { transition: transform 0.2s; display: inline-block; }
+    .toggle-sources[aria-expanded="true"] .arrow { transform: rotate(90deg); }
+    .hh-foot .share-btn { margin-left: auto; }
+    .sources {
+      display: none; padding: 0 2.2rem 1.4rem; background: rgba(0,0,0,0.025);
+    }
+    .sources.open { display: block; }
+    .sources ol { padding-left: 1.2rem; }
+    .sources li {
+      font-size: 0.78rem; line-height: 1.65; color: rgba(20,10,5,0.55); margin-bottom: 0.35rem;
+    }
+    .sources a { color: var(--blue); word-break: break-word; }
+
+    /* QUICK HITS */
+    .qh-controls { display: flex; justify-content: flex-end; margin-bottom: 0.8rem; }
+    .qh-list { border-top: 1px solid var(--rule); }
+    .qh { border-bottom: 1px solid var(--rule); scroll-margin-top: 80px; }
+    .qh-btn {
+      width: 100%; text-align: left; background: none; border: none; cursor: pointer;
+      display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center;
+      padding: 1rem 0.2rem; color: var(--text); font: inherit;
+    }
+    .qh-btn:hover .qh-title { color: var(--red); }
+    .qh-tag {
+      font-family: 'Space Mono', monospace; font-size: 0.5rem;
+      letter-spacing: 0.16em; text-transform: uppercase; color: rgba(20,10,5,0.40);
+      display: block; margin-bottom: 0.25rem;
+    }
+    .qh-title { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.05rem; line-height: 1.3; transition: color 0.15s; }
+    .qh-icon {
+      width: 22px; height: 22px; border: 1px solid rgba(20,10,5,0.25);
+      display: grid; place-items: center; font-family: 'Space Mono', monospace; font-size: 0.8rem;
+      color: rgba(20,10,5,0.55); transition: transform 0.2s, background 0.2s;
+    }
+    .qh.open .qh-icon { transform: rotate(45deg); background: var(--red); color: #fff; border-color: var(--red); }
+    .qh-panel { display: none; padding: 0 0.2rem 1.2rem; }
+    .qh.open .qh-panel { display: block; }
+    .qh-panel p { font-size: 0.93rem; line-height: 1.8; color: var(--body); font-weight: 300; }
+    .qh-src { margin-top: 0.6rem; font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.06em; color: rgba(20,10,5,0.45); }
+    .qh-src a { color: var(--blue); margin-right: 0.8rem; }
+
+    /* WATCH */
+    .watch { border-left: 2px solid var(--blue); margin-left: 0.4rem; }
+    .watch-item { position: relative; padding: 0 0 1.4rem 1.6rem; }
+    .watch-item::before {
+      content: ''; position: absolute; left: -7px; top: 0.35rem;
+      width: 12px; height: 12px; background: var(--ink); border: 2px solid var(--blue); border-radius: 50%;
+    }
+    .watch-item.big::before { background: var(--red); border-color: var(--red); }
+    .watch-date {
+      font-family: 'Space Mono', monospace; font-size: 0.6rem; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--blue); display: block; margin-bottom: 0.25rem;
+    }
+    .watch-item.big .watch-date { color: var(--red); }
+    .watch-item p { font-size: 0.93rem; line-height: 1.7; color: var(--body); font-weight: 300; }
+    .watch-item a { color: var(--blue); font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.06em; }
+
+    .hidden { display: none !important; }
+    .empty-note { display: none; font-style: italic; color: var(--muted); font-size: 0.9rem; padding: 1rem 0; }
+
+    /* SIGNUP */
+    .signup {
+      max-width: 900px; margin: 4.5rem auto 0; padding: 0 3rem;
+    }
+    .signup-inner {
+      border: 1px solid var(--rule); background: var(--ink2); padding: 3rem;
+      position: relative; text-align: center;
+    }
+    .signup-inner::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+    .signup-title { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.7rem; margin-bottom: 0.6rem; }
+    .signup-text { font-size: 0.92rem; line-height: 1.75; color: rgba(20,10,5,0.55); max-width: 480px; margin: 0 auto 1.6rem; font-weight: 300; }
+    .signup-form {
+      display: flex; max-width: 440px; margin: 0 auto;
+      border: 1px solid rgba(0,0,0,0.14); background: rgba(0,0,0,0.04);
+    }
+    .signup-form:focus-within { border-color: rgba(20,10,5,0.38); }
+    .signup-form input {
+      flex: 1; padding: 0.85rem 1rem; background: transparent; border: none; outline: none;
+      color: var(--text); font-family: 'Source Serif 4', serif; font-size: 0.88rem; min-width: 0;
+    }
+    .signup-form input::placeholder { color: rgba(20,10,5,0.30); font-style: italic; }
+    .signup-form button {
+      padding: 0.85rem 1.3rem; background: var(--red); color: #fff; border: none; cursor: pointer;
+      font-family: 'Space Mono', monospace; font-size: 0.6rem; letter-spacing: 0.1em;
+      text-transform: uppercase; font-weight: 700; white-space: nowrap;
+    }
+    .signup-form button:hover { background: #991b1b; }
+    .signup-note { font-family: 'Space Mono', monospace; font-size: 0.52rem; color: rgba(20,10,5,0.35); margin-top: 0.6rem; letter-spacing: 0.06em; }
+
+    footer {
+      background: #DFD0A8; border-top: 1px solid var(--rule);
+      padding: 2rem 3rem; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem; margin-top: 5rem;
+    }
+    .footer-copy { font-family: 'Space Mono', monospace; font-size: 0.57rem; color: rgba(20,10,5,0.35); letter-spacing: 0.06em; }
+    .footer-note { font-size: 0.7rem; color: rgba(20,10,5,0.35); font-style: italic; max-width: 400px; text-align: right; line-height: 1.6; }
+    .bottom-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--red) 50%, var(--blue) 50%); }
+
+    .toast {
+      position: fixed; bottom: 1.5rem; left: 50%; transform: translate(-50%, 20px);
+      background: var(--text); color: var(--ink); font-family: 'Space Mono', monospace;
+      font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 0.7rem 1.1rem; opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 50;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (max-width: 720px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links { gap: 1.1rem; }
+      .masthead { grid-template-columns: 1fr; padding: 2.5rem 1.5rem 2rem; gap: 1.5rem; }
+      .masthead-logo { width: 100%; aspect-ratio: 16 / 9; }
+      .masthead-logo img { object-position: 50% 42%; }
+      .meta-bar, .key, .contents, .section, .signup { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .toolbar-inner { padding: 0.7rem 1.5rem; flex-wrap: nowrap; overflow-x: auto; }
+      .chip { white-space: nowrap; flex-shrink: 0; }
+      .meta-inner .share-btn { margin-left: 0; }
+      .hh-head { padding: 1.6rem 1.4rem 0; }
+      .hh-body { padding: 0 1.4rem 1.4rem; }
+      .hh-foot { padding: 0.9rem 1.4rem; }
+      .sources { padding: 0 1.4rem 1.2rem; }
+      .names { grid-template-columns: 1fr; }
+      .contents .s { display: none; }
+      .signup-inner { padding: 2.2rem 1.4rem; }
+      .signup-form { flex-direction: column; }
+      footer { flex-direction: column; align-items: flex-start; }
+      .footer-note { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-rule"></div>
+
+<nav>
+  <a href="/" class="nav-left">Political Hypocrites</a>
+  <ul class="nav-links">
+    <li><a href="/investigations">Investigations</a></li>
+    <li><a href="/current-events">Current Events</a></li>
+    <li><a href="/presidents">Presidents</a></li>
+    <li><a href="/opinions">Opinions</a></li>
+    <li><a href="/weekly-updates" class="active">Weekly Updates</a></li>
+    <li><a href="/about">About</a></li>
+  </ul>
+</nav>
+
+<header class="masthead">
+  <div class="masthead-logo">
+    <img src="/logo.png" alt="Political Hypocrites logo: a blue hand and a red hand shaking above two divided crowds" />
+  </div>
+  <div>
+    <div class="breadcrumb">
+      <a href="/weekly-updates">Weekly Updates</a>
+      <span>/</span>
+      <span>Week of November 30, 2026</span>
+    </div>
+    <span class="page-label">Weekly Update</span>
+    <h1 class="page-title">
+      <span class="blue">The Week in</span>
+      <span class="red">Washington</span>
+    </h1>
+    <p class="page-dek">November 30 to December 6, 2026. A war Congress never authorized becomes the price of keeping the lights on, a stock ban leaves the back door open, and the Secretary of State says one thing in private.</p>
+  </div>
+</header>
+
+<div class="meta-bar">
+  <div class="meta-inner">
+    <span class="meta-item"><strong>By</strong> Political Hypocrites</span>
+    <span class="meta-item"><strong>Covers</strong> Nov. 30 to Dec. 6, 2026</span>
+    <span class="meta-item"><strong>Published</strong> December 7, 2026</span>
+    <a href="https://twitter.com/intent/tweet?text=The+Week+in+Washington%3A+Iran+war+money%2C+a+stock+ban+with+a+back+door%2C+and+four+votes+against+Epstein+victims&url=https://politicalhypocrites.us/weekly-updates/week-of-nov-30-2026" target="_blank" rel="noopener" class="share-btn">Share on X</a>
+  </div>
+</div>
+
+<div class="key">
+  <div class="key-inner">
+    Reported facts are sourced at the bottom of each story. My own views are marked <span class="badge op">Opinion</span> and my calls on what happens next are marked <span class="badge pred">Prediction</span> so you can hold me to them.
+  </div>
+</div>
+
+<div class="toolbar" id="toolbar">
+  <div class="toolbar-inner">
+    <span class="toolbar-label">Filter</span>
+    <button class="chip on" data-filter="all">All</button>
+    <button class="chip" data-filter="war">War and Foreign Policy</button>
+    <button class="chip" data-filter="congress">Congress</button>
+    <button class="chip" data-filter="money">Money and Power</button>
+    <button class="chip" data-filter="courts">Courts and Justice</button>
+    <button class="chip" data-filter="economy">Economy</button>
+  </div>
+</div>
+
+<div class="contents" id="contents">
+  <span class="block-label" style="margin-bottom:0.8rem">The Hard Hitters</span>
+  <ol>
+    <li><a href="#iran-war-money"><span class="t">Congress finally reaches for the purse strings</span><span class="s">Iran war and the Dec. 11 deadline</span></a></li>
+    <li><a href="#stock-ban"><span class="t">A stock ban with a back door</span><span class="s">House stock trading bills</span></a></li>
+    <li><a href="#epstein-four"><span class="t">Four votes against the victims</span><span class="s">Epstein Files Transparency Act II</span></a></li>
+    <li><a href="#schumer"><span class="t">Why fight for a job you're leaving?</span><span class="s">Schumer's reelection and retirement</span></a></li>
+    <li><a href="#rubio"><span class="t">Rubio says one thing in Brussels</span><span class="s">Russia, Ukraine and NATO</span></a></li>
+  </ol>
+</div>
+
+<!-- HARD HITTERS -->
+<section class="section" id="hard-hitters">
+  <div class="section-divider"><span>The Hard Hitters</span></div>
+
+  <!-- 1 -->
+  <article class="hh filterable" id="iran-war-money" data-cats="war congress">
+    <div class="hh-head">
+      <div class="hh-tags"><span class="tag num">01</span><span class="tag">War and Foreign Policy</span><span class="tag">Congress</span></div>
+      <h2 class="hh-title">Congress finally reaches for the purse strings</h2>
+    </div>
+    <div class="hh-body">
+      <div class="facts">
+        <span class="block-label">The Facts</span>
+        <p>Government funding runs out Friday, Dec. 11. Democrats want language that would block money for offensive operations against Iran, including the naval blockade, unless Congress authorizes them. In exchange, they would approve funds to restock munitions. Majority Leader John Thune says the blockade language is causing problems, and House Appropriations Chair Tom Cole opposes limiting the president. The same week, Trump said the US no longer needs a deal with Iran, said regime change "would be fine," and pushed for a $1.5 trillion defense budget. An F-16 also went down near the Strait of Hormuz, and the cause is still under investigation. Both chambers passed a War Powers Resolution in June, but it was never binding.</p>
+      </div>
+      <div class="take">
+        <p><span class="badge op">Opinion</span>I don't believe most Democrats are fighting this war on principle. I believe they're fighting it because they don't hold the White House. Obama took us into Libya in 2011 without Congress signing off, and the outrage was nowhere close to this. That said, I'll take it. Nine months into a war Congress never authorized, someone in Washington is finally using the one power that actually works: the money. Every Republican who ran on "no new wars" should be the first to sign on.</p>
+      </div>
+    </div>
+    <div class="hh-foot">
+      <button class="toggle-sources" aria-expanded="false"><span class="arrow">▸</span> Sources (8)</button>
+      <a class="share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Nine+months+into+a+war+Congress+never+authorized%2C+someone+is+finally+using+the+power+of+the+purse.&url=https://politicalhypocrites.us/weekly-updates/week-of-nov-30-2026%23iran-war-money">Share on X</a>
+    </div>
+    <div class="sources">
+      <ol>
+        <li>AP, "Democrats see new leverage to restrict Trump's war in Iran as a possible government shutdown looms," Dec. 6, 2026. <a href="https://abcnews.com/Business/wireStory/democrats-new-leverage-restrict-trumps-war-iran-government-138687546" target="_blank" rel="noopener">abcnews.com</a></li>
+        <li>Roll Call, "Size and shape of spending package a wild card as talks ramp up," Dec. 3, 2026. <a href="https://rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up" target="_blank" rel="noopener">rollcall.com</a></li>
+        <li>Forbes, "Trump Says U.S. No Longer Needs Iran Peace Deal After 9 Months Of War," Dec. 1, 2026. <a href="https://forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war" target="_blank" rel="noopener">forbes.com</a></li>
+        <li>Breaking Defense, "Trump uses Reagan forum speech to defend foreign policy record," Dec. 2026. <a href="https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/" target="_blank" rel="noopener">breakingdefense.com</a></li>
+        <li>CBS News, "Downing of U.S. F-16 near Strait of Hormuz under investigation as possible friendly fire," Dec. 2026. <a href="https://cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran" target="_blank" rel="noopener">cbsnews.com</a></li>
+        <li>Al Jazeera, "US Senate approves Iran war powers resolution: What that means for Trump," June 24, 2026. <a href="https://aljazeera.com/news/2026/6/24/us-senate-approves-iran-war-powers-resolution-what-that-means-for-trump" target="_blank" rel="noopener">aljazeera.com</a></li>
+        <li>Al Jazeera, "US House votes to limit Iran war for first time since ceasefire breakdown," July 23, 2026 (concurrent resolution never sent to the president). <a href="https://aljazeera.com/news/2026/7/23/us-house-votes-to-limit-iran-war-for-first-time-since-ceasefire-breakdown" target="_blank" rel="noopener">aljazeera.com</a></li>
+        <li>AP via MPR News, "House rejects measure to continue US role in Libya," June 24, 2011 (House voted 295 to 123 against authorizing the Libya mission). <a href="https://www.mprnews.org/story/2011/06/24/obama-libya" target="_blank" rel="noopener">mprnews.org</a></li>
+      </ol>
+    </div>
+  </article>
+
+  <!-- 2 -->
+  <article class="hh filterable" id="stock-ban" data-cats="congress money">
+    <div class="hh-head">
+      <div class="hh-tags"><span class="tag num">02</span><span class="tag">Congress</span><span class="tag">Money and Power</span></div>
+      <h2 class="hh-title">A stock ban with a back door</h2>
+    </div>
+    <div class="hh-body">
+      <div class="facts">
+        <span class="block-label">The Facts</span>
+        <p>After a narrower bill stalled, Rep. Bryan Steil's new version would stop members of Congress, the president, the vice president and Supreme Court justices from buying new stock. They can keep everything they already own and sell it with 7 to 14 days' public notice. Rep. Anna Paulina Luna's rival bill also bans crypto trading. A House vote is expected Wednesday. Steil lost his own reelection, and Democrats plan to write their own ban when they take over in January.</p>
+      </div>
+      <div class="take">
+        <p><span class="badge op">Opinion</span>This is a ban with a back door. Nobody has to sell what they already own, so the people writing our laws can still write them in their own favor. A week's notice before selling changes nothing about who gets rich when a policy moves a stock. I laid out how deep this goes in <a href="/investigations/the-best-investment-in-washington">The Best Investment in Washington Is a Seat in Congress</a>. Until officials are forced to divest or use real blind trusts, this isn't reform. It's a press release.</p>
+      </div>
+    </div>
+    <div class="hh-foot">
+      <button class="toggle-sources" aria-expanded="false"><span class="arrow">▸</span> Sources (4)</button>
+      <a class="share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=The+new+congressional+stock+ban+lets+them+keep+everything+they+already+own.+That%27s+not+reform.&url=https://politicalhypocrites.us/weekly-updates/week-of-nov-30-2026%23stock-ban">Share on X</a>
+    </div>
+    <div class="sources">
+      <ol>
+        <li>Roll Call, "Republicans roll out broader stock-trading proposal," Dec. 4, 2026. <a href="https://rollcall.com/2026/12/04/republicans-roll-out-broader-stock-trading-proposal" target="_blank" rel="noopener">rollcall.com</a></li>
+        <li>Bloomberg Government, "House Republicans Release Two Competing Stock Ban Proposals," Dec. 4, 2026. <a href="https://news.bgov.com/bloomberg-government-news/house-republicans-release-broad-government-official-stock-ban" target="_blank" rel="noopener">news.bgov.com</a></li>
+        <li>AP, "House Republicans look to extend stock trading restrictions to president, Supreme Court," Dec. 4, 2026. <a href="https://www.ksat.com/news/politics/2026/12/04/house-republicans-look-to-extend-stock-trading-restrictions-to-president-supreme-court/" target="_blank" rel="noopener">ksat.com</a></li>
+        <li>The Hill, "Republicans outline stricter stock trading ban with vote set for next week," Dec. 2026. <a href="https://thehill.com/homenews/house/6255258-new-stock-trading-legislation-vote/" target="_blank" rel="noopener">thehill.com</a></li>
+      </ol>
+    </div>
+  </article>
+
+  <!-- 3 -->
+  <article class="hh filterable" id="epstein-four" data-cats="congress courts">
+    <div class="hh-head">
+      <div class="hh-tags"><span class="tag num">03</span><span class="tag">Congress</span><span class="tag">Courts and Justice</span></div>
+      <h2 class="hh-title">Four votes against the victims</h2>
+    </div>
+    <div class="hh-body">
+      <div class="facts">
+        <span class="block-label">The Facts</span>
+        <p>The House passed the Epstein Files Transparency Act II 419 to 4 on Dec. 1. It would let victims, state attorneys general and members of Congress sue the Justice Department over records it is still withholding. Rep. Thomas Massie forced it to the floor with a discharge petition. Speaker Mike Johnson called the bill unnecessary but did not whip against it. Semafor reports the White House asked House Republicans to block it, and they refused. It now goes to the Senate.</p>
+        <div class="vote-tally" aria-label="419 yes, 4 no">
+          <div class="yes" style="flex:419"></div><div class="no" style="flex:4; min-width:4px"></div>
+        </div>
+        <div class="tally-legend"><span>419 Yes</span><span>4 No</span></div>
+      </div>
+      <div class="take">
+        <p><span class="badge op">Opinion</span>There is no reason to vote against letting victims sue for the records of the man who abused them. Four members did it anyway, and their names belong on the record:</p>
+        <div class="names">
+          <div class="name"><b>Rep. Clay Higgins</b><span>R, Louisiana</span></div>
+          <div class="name"><b>Rep. Tom McClintock</b><span>R, California</span></div>
+          <div class="name"><b>Rep. John Rutherford</b><span>R, Florida</span></div>
+          <div class="name"><b>Rep. Pete Sessions</b><span>R, Texas</span></div>
+        </div>
+        <p>Now it's the Senate's turn, and Democrats take control in January. If this bill dies quietly under a Democratic Senate, that tells you exactly who these files protect.</p>
+      </div>
+    </div>
+    <div class="hh-foot">
+      <button class="toggle-sources" aria-expanded="false"><span class="arrow">▸</span> Sources (4)</button>
+      <a class="share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=419+to+4.+These+are+the+four+members+who+voted+against+letting+Epstein+victims+sue+for+the+files%3A+Higgins%2C+McClintock%2C+Rutherford%2C+Sessions.&url=https://politicalhypocrites.us/weekly-updates/week-of-nov-30-2026%23epstein-four">Share on X</a>
+    </div>
+    <div class="sources">
+      <ol>
+        <li>CNN via KEYT, "House overwhelmingly passes new Epstein files bill, but four Republicans oppose it," Dec. 1, 2026. <a href="https://keyt.com/?p=1504301" target="_blank" rel="noopener">keyt.com</a></li>
+        <li>NBC Washington, "House overwhelmingly passes new bill on Epstein files," Dec. 1, 2026. <a href="https://www.nbcwashington.com/news/politics/house-vote-second-epstein-files-transparency-act/4189769/" target="_blank" rel="noopener">nbcwashington.com</a></li>
+        <li>PBS NewsHour / AP, "House overwhelmingly passes bill to compel the release of more Epstein records," Dec. 1, 2026. <a href="https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records" target="_blank" rel="noopener">pbs.org</a></li>
+        <li>Semafor, "Republicans refuse to block Epstein files bill after White House asks," Dec. 2, 2026. <a href="https://www.semafor.com/article/12/02/2026/republicans-refuse-to-block-epstein-files-bill-after-white-house-asks" target="_blank" rel="noopener">semafor.com</a></li>
+      </ol>
+    </div>
+  </article>
+
+  <!-- 4 -->
+  <article class="hh filterable" id="schumer" data-cats="congress money war">
+    <div class="hh-head">
+      <div class="hh-tags"><span class="tag num">04</span><span class="tag">Congress</span><span class="tag">Money and Power</span></div>
+      <h2 class="hh-title">Why fight for a job you're leaving?</h2>
+    </div>
+    <div class="hh-body">
+      <div class="facts">
+        <span class="block-label">The Facts</span>
+        <p>On Dec. 1, Senate Democrats reelected Chuck Schumer as their leader in a secret ballot, beating Sen. Chris Van Hollen's challenge in the first contested race for the job in decades. Five days later, Schumer, 76, announced he won't run for a sixth term in 2028.</p>
+      </div>
+      <div class="take">
+        <p><span class="badge op">Opinion</span>Schumer fought to keep this job while knowing he was on his way out. I believe the reason is that the next two years are the war wing's last window, and he wants to be the one holding the gavel when it closes. His loud criticism of the Iran war is what it costs to be a Democrat with Trump in office. It isn't a conviction. Look at how he votes when a Democrat is president, and look at who funds him, and I think you'll see a man who wants these wars to keep going. I made this case in <a href="/opinions/a-war-to-run-on">A War to Run On</a>.</p>
+        <p><span class="badge pred">Prediction</span>In 2028, voters in both parties will clean house of the warhawks, the neocons and the candidates bankrolled by AIPAC. Schumer knows it, and that's why these next two years matter so much to him.</p>
+      </div>
+    </div>
+    <div class="hh-foot">
+      <button class="toggle-sources" aria-expanded="false"><span class="arrow">▸</span> Sources (2)</button>
+      <a class="share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Schumer+fought+to+keep+his+job%2C+then+announced+he%27s+leaving+five+days+later.+Why%3F&url=https://politicalhypocrites.us/weekly-updates/week-of-nov-30-2026%23schumer">Share on X</a>
+    </div>
+    <div class="sources">
+      <ol>
+        <li>PBS NewsHour / AP, "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen," Dec. 1, 2026. <a href="https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen" target="_blank" rel="noopener">pbs.org</a></li>
+        <li>AP, "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader," Dec. 6, 2026. <a href="https://www.click2houston.com/news/politics/2026/12/06/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/" target="_blank" rel="noopener">click2houston.com</a></li>
+      </ol>
+    </div>
+  </article>
+
+  <!-- 5 -->
+  <article class="hh filterable" id="rubio" data-cats="war">
+    <div class="hh-head">
+      <div class="hh-tags"><span class="tag num">05</span><span class="tag">War and Foreign Policy</span></div>
+      <h2 class="hh-title">Rubio says one thing in Brussels, the White House says another</h2>
+    </div>
+    <div class="hh-body">
+      <div class="facts">
+        <span class="block-label">The Facts</span>
+        <p>According to Reuters and the Wall Street Journal, Secretary of State Marco Rubio privately told NATO counterparts that Russia hasn't been serious about negotiating a settlement. That contradicts envoys Steve Witkoff and Jared Kushner, who believe Putin wants a permanent deal. Russia carried out some of its heaviest strikes on Kyiv of the war from Dec. 1 to 3. On Friday, the US, Ukraine and European allies urged Moscow to set a date for talks.</p>
+      </div>
+      <div class="take">
+        <p><span class="badge op">Opinion</span>Rubio may be right that Moscow isn't negotiating in good faith, but Washington keeps missing why. Russia will never accept NATO weapons and Western-backed governments on its border. We wouldn't either. Picture China arming Mexico. Look how fast Trump threatened Canada with a 100% tariff over a trade deal with China, and that deal was about electric cars and canola. If Canada had started taking Chinese weapons, I believe Toronto would have been hit before the shipment arrived. None of this excuses the strikes on Kyiv this week. But talks that ignore the one thing the other side will never accept aren't peace talks.</p>
+      </div>
+    </div>
+    <div class="hh-foot">
+      <button class="toggle-sources" aria-expanded="false"><span class="arrow">▸</span> Sources (5)</button>
+      <a class="share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Rubio+privately+tells+NATO+Russia+isn%27t+serious+about+peace.+Washington+keeps+missing+why.&url=https://politicalhypocrites.us/weekly-updates/week-of-nov-30-2026%23rubio">Share on X</a>
+    </div>
+    <div class="sources">
+      <ol>
+        <li>Reuters via Daily Maverick, "Rubio says Russia not serious about Ukraine peace deal, sources say," Dec. 4, 2026. <a href="https://dailymaverick.co.za/article/2026-12-04-rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say" target="_blank" rel="noopener">dailymaverick.co.za</a></li>
+        <li>Reuters, "Rubio warns of Russia-Ukraine war spillover," Dec. 2, 2026. <a href="https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/" target="_blank" rel="noopener">reuters.com</a></li>
+        <li>United24 Media, citing the Wall Street Journal and the UN Human Rights Monitoring Mission in Ukraine, "Rubio Tells NATO Allies Russia Is Not Serious About Peace Talks," Dec. 2026. <a href="https://united24media.com/world/rubio-tells-nato-allies-russia-is-not-serious-about-peace-talks-24943" target="_blank" rel="noopener">united24media.com</a></li>
+        <li>Kyiv Post, "Ukraine, US, Europe Declare They Are 'Fully Aligned' for Peace Talks," Dec. 2026. <a href="https://www.kyivpost.com/post/92134" target="_blank" rel="noopener">kyivpost.com</a></li>
+        <li>AP via PBS NewsHour, "Trump threatens Canada with 100% tariffs over its new China trade deal," Jan. 24, 2026. <a href="https://www.pbs.org/newshour/world/trump-threatens-canada-with-100-tariffs-over-its-new-china-trade-deal" target="_blank" rel="noopener">pbs.org</a></li>
+      </ol>
+    </div>
+  </article>
+</section>
+
+<!-- QUICK HITS -->
+<section class="section" id="quick-hits">
+  <div class="section-divider"><span>Quick Hits</span></div>
+  <div class="qh-controls"><button class="share-btn" id="expand-all">Expand all</button></div>
+  <div class="qh-list">
+
+    <div class="qh filterable" data-cats="courts war" id="qh-hasan">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Courts and Justice</span><span class="qh-title">Nidal Hasan executed by firing squad at Fort Hood</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>The Army executed Nidal Hasan on Saturday, Dec. 5, at Fort Hood, where he killed 13 people in 2009. It was the first US military execution since 1961 and the first by firing squad since 1945. Only two members of the media were allowed to witness it, and it was not shown to the public.</p>
+        <div class="qh-src">Sources: <a href="https://www.army.mil/article/297291" target="_blank" rel="noopener">U.S. Army</a><a href="https://www.opb.org/article/2026/12/05/nidal-hasan-fort-hood-execution/" target="_blank" rel="noopener">AP via OPB</a><a href="https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad" target="_blank" rel="noopener">Al Jazeera</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="money war congress" id="qh-nvidia">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Money and Power</span><span class="qh-title">Nvidia's chips in China: Huang grilled, Lutnick goes private</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Nvidia CEO Jensen Huang sat for a roughly 12-hour closed-door interview with two House committees about how the company's top AI chips reached China. House Foreign Affairs Chair Brian Mast says the scandal is bigger than it looks, and the Justice Department has subpoenaed Nvidia in chip-smuggling probes. Commerce Secretary Howard Lutnick backed out of a public appearance and will testify behind closed doors on Dec. 17.</p>
+        <div class="qh-src">Sources: <a href="https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill" target="_blank" rel="noopener">PBS / AP</a><a href="https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee" target="_blank" rel="noopener">House Foreign Affairs</a><a href="https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/" target="_blank" rel="noopener">Reuters</a><a href="https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/" target="_blank" rel="noopener">Washington Post</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="courts money" id="qh-pardons">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Courts and Justice</span><span class="qh-title">63 pardons and commutations, and no list</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>A White House official says Trump granted clemency to 63 people on Dec. 3. As of this writing, the White House has not released the full list of names.</p>
+        <div class="qh-src">Source: <a href="https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331" target="_blank" rel="noopener">ABC News</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="courts money" id="qh-homan">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Courts and Justice</span><span class="qh-title">The Homan probe was closed partly for lack of prosecutors</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Newly released emails suggest the Justice Department closed a corruption investigation into border czar Tom Homan partly because it didn't have the prosecutors to staff it. Homan denies wrongdoing.</p>
+        <div class="qh-src">Source: <a href="https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html" target="_blank" rel="noopener">New York Times</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="courts congress" id="qh-reitz">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Courts and Justice</span><span class="qh-title">A US attorney warns Democrats their investigations may be illegal</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Since the midterms, Aaron Reitz, the US attorney for the Southern District of Texas, has sent about half a dozen letters to Democratic lawmakers, including Sen. Elizabeth Warren, warning that their planned congressional investigations may be illegal. Legal experts told AP the warnings have little legal basis, and a watchdog group filed a bar complaint.</p>
+        <div class="qh-src">Source: <a href="https://abcnews.com/Politics/wireStory/warning-letters-democrats-thrust-texas-prosecutor-spotlight-138544875" target="_blank" rel="noopener">AP via ABC News</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="congress economy" id="qh-permitting">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Congress</span><span class="qh-title">The permitting overhaul is now law</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Trump signed the Bipartisan American Affordability and Jobs Act on Dec. 3. It speeds up federal reviews for power plants, transmission lines and data centers and limits lawsuits against them. The House passed it 249 to 176. Unions and industry backed it, while environmental groups called it a major rollback of protections.</p>
+        <div class="qh-src">Sources: <a href="https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/" target="_blank" rel="noopener">White House</a><a href="https://www.ksat.com/news/politics/2026/12/01/house-passes-bill-to-speed-up-permitting-reviews-for-energy-and-infrastructure-projects/" target="_blank" rel="noopener">AP</a><a href="https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns" target="_blank" rel="noopener">Al Jazeera</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="economy" id="qh-jobs">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Economy</span><span class="qh-title">The economy lost 6,000 jobs in November</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Economists expected about 90,000 new jobs. Instead, payrolls fell by 6,000. Unemployment stood at 4.0%, and wages rose more slowly than prices. Stocks fell sharply on the news.</p>
+        <div class="qh-src">Sources: <a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html" target="_blank" rel="noopener">CNBC</a><a href="https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="economy money" id="qh-warsh">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Economy</span><span class="qh-title">Trump says the Fed chair called him during the blackout period</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Trump said Fed Chair Kevin Warsh phoned him on Dec. 3 to talk about the economy, during the quiet period before the Fed's meeting. Trump again pushed for rate cuts and dismissed inflation worries as "yips." The Fed declined to comment, and markets expect a rate hike at the Dec. 8 and 9 meeting.</p>
+        <div class="qh-src">Source: <a href="https://www.foxbusiness.com/politics/trump-dismisses-feds-inflation-yips-says-strong-economy-demands-lower-rates" target="_blank" rel="noopener">Fox Business</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="war" id="qh-hegseth">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">War and Foreign Policy</span><span class="qh-title">Trump asks allies who could replace Hegseth</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Four people told the Washington Post that Trump has asked allies who could replace Defense Secretary Pete Hegseth, citing concern that his standing with lawmakers could stall nominations and the defense budget. The White House and Hegseth's office say he is staying.</p>
+        <div class="qh-src">Source: <a href="https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/" target="_blank" rel="noopener">Washington Post</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="courts" id="qh-ar15">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Courts and Justice</span><span class="qh-title">The Supreme Court appears ready to strike AR-15 bans</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>During Dec. 2 arguments over the Connecticut and Cook County, Illinois bans, the Court's conservative majority appeared likely to strike them down, while Justice Barrett suggested states could still heavily regulate the weapons. A ruling is expected by the end of June 2027.</p>
+        <div class="qh-src">Sources: <a href="https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992" target="_blank" rel="noopener">ABC News</a><a href="https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles" target="_blank" rel="noopener">Al Jazeera</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="courts" id="qh-arch">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Courts and Justice</span><span class="qh-title">A second judge blocks Trump's arch near Arlington</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>Judge Tanya Chutkan blocked the planned 250-foot arch near Arlington National Cemetery, finding the Interior Department's approval likely violated the Commemorative Works Act. A separate Virginia ruling against the arch is already on appeal.</p>
+        <div class="qh-src">Sources: <a href="https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project" target="_blank" rel="noopener">AP via PBS</a><a href="https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/" target="_blank" rel="noopener">CBS News</a></div>
+      </div>
+    </div>
+
+    <div class="qh filterable" data-cats="congress" id="qh-mn1">
+      <button class="qh-btn" aria-expanded="false"><span><span class="qh-tag">Congress</span><span class="qh-title">A 317-vote recount gives Democrats 260 House seats</span></span><span class="qh-icon">+</span></button>
+      <div class="qh-panel">
+        <p>After a hand recount, Democrat Jake Johnson beat Rep. Brad Finstad by 317 votes in Minnesota's 1st District, a seat Republicans had held. That gives Democrats 260 House seats, their most since the early 1990s.</p>
+        <div class="qh-src">Source: <a href="https://www.mprnews.org/story/2026/12/03/jake-johnson-gives-democrats-260th-us-house-seat-with-win-over-gop-brad-finstad" target="_blank" rel="noopener">MPR News</a></div>
+      </div>
+    </div>
+
+    <p class="empty-note" id="qh-empty">No quick hits in this category this week.</p>
+  </div>
+</section>
+
+<!-- WHAT TO WATCH -->
+<section class="section" id="watch">
+  <div class="section-divider"><span>What to Watch This Week</span></div>
+  <div class="watch">
+    <div class="watch-item filterable" data-cats="courts">
+      <span class="watch-date">Tue, Dec. 8</span>
+      <p>The Supreme Court hears RNC v. Mi Familia Vota, the challenge over Arizona's proof of citizenship rules for voter registration.</p>
+      <a href="https://www.supremecourt.gov/oral_arguments/hearinglists/HearingList-December2026.pdf" target="_blank" rel="noopener">supremecourt.gov</a>
+    </div>
+    <div class="watch-item filterable" data-cats="economy">
+      <span class="watch-date">Dec. 8 and 9</span>
+      <p>The Federal Reserve meets. Markets expect a rate hike despite the weak jobs report and Trump's push for cuts.</p>
+      <a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html" target="_blank" rel="noopener">CNBC</a>
+    </div>
+    <div class="watch-item filterable" data-cats="courts">
+      <span class="watch-date">Wed, Dec. 9</span>
+      <p>The Supreme Court hears DHS v. D.V.D., on deporting immigrants to third countries.</p>
+      <a href="https://www.scotusblog.com/cases/department-of-homeland-security-v-dvd-2/" target="_blank" rel="noopener">SCOTUSblog</a>
+    </div>
+    <div class="watch-item filterable" data-cats="congress money">
+      <span class="watch-date">Wed, Dec. 9 (expected)</span>
+      <p>House votes on the competing stock trading bills from Steil and Luna.</p>
+      <a href="https://news.bgov.com/bloomberg-government-news/house-republicans-release-broad-government-official-stock-ban" target="_blank" rel="noopener">Bloomberg Government</a>
+    </div>
+    <div class="watch-item big filterable" data-cats="congress war">
+      <span class="watch-date">Fri, Dec. 11</span>
+      <p>Government funding runs out at midnight. Iran war limits and Pentagon money are the sticking points.</p>
+      <a href="https://abcnews.com/Business/wireStory/democrats-new-leverage-restrict-trumps-war-iran-government-138687546" target="_blank" rel="noopener">AP via ABC News</a>
+    </div>
+    <div class="watch-item filterable" data-cats="congress">
+      <span class="watch-date">Sat, Dec. 12</span>
+      <p>Louisiana's general election, including US House races in the 5th and 6th districts.</p>
+      <a href="https://news.ballotpedia.org/2026/12/01/elections-ballotpedia-is-covering-in-december-2026/" target="_blank" rel="noopener">Ballotpedia</a>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNUP -->
+<div class="signup">
+  <div class="signup-inner">
+    <h2 class="signup-title">Get the Weekly Update by email</h2>
+    <p class="signup-text">One email a week with the stories that matter, what I think about them, and what to watch next.</p>
+    <div class="signup-form">
+      <input type="email" id="email-input" placeholder="your@email.com" autocomplete="off" />
+      <button type="button" id="signup-btn">Sign Me Up</button>
+    </div>
+    <p class="signup-note" id="signup-note">No spam. Just the record.</p>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-copy">© 2026 PoliticalHypocrites.us. All data sourced from public records.</span>
+  <p class="footer-note">Nonpartisan. Democrats and Republicans held equally accountable. Not affiliated with any party, PAC, or candidate.</p>
+</footer>
+<div class="bottom-rule"></div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  // Sources toggles
+  document.querySelectorAll('.toggle-sources').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var src = btn.closest('.hh').querySelector('.sources');
+      var open = src.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Quick hit accordions
+  var qhs = Array.prototype.slice.call(document.querySelectorAll('.qh'));
+  qhs.forEach(function (qh) {
+    var btn = qh.querySelector('.qh-btn');
+    btn.addEventListener('click', function () {
+      var open = qh.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      updateExpandLabel();
+    });
+  });
+  var expandBtn = document.getElementById('expand-all');
+  function visibleQhs() { return qhs.filter(function (q) { return !q.classList.contains('hidden'); }); }
+  function updateExpandLabel() {
+    var vis = visibleQhs();
+    var allOpen = vis.length && vis.every(function (q) { return q.classList.contains('open'); });
+    expandBtn.textContent = allOpen ? 'Collapse all' : 'Expand all';
+  }
+  expandBtn.addEventListener('click', function () {
+    var vis = visibleQhs();
+    var allOpen = vis.every(function (q) { return q.classList.contains('open'); });
+    vis.forEach(function (q) {
+      q.classList.toggle('open', !allOpen);
+      q.querySelector('.qh-btn').setAttribute('aria-expanded', !allOpen ? 'true' : 'false');
+    });
+    updateExpandLabel();
+  });
+
+  // Filters
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.filterable'));
+  chips.forEach(function (chip) {
+    var f = chip.getAttribute('data-filter');
+    var n = f === 'all' ? items.length : items.filter(function (el) { return el.getAttribute('data-cats').split(' ').indexOf(f) > -1; }).length;
+    var c = document.createElement('span'); c.className = 'count'; c.textContent = n; chip.appendChild(c);
+    chip.addEventListener('click', function () {
+      chips.forEach(function (x) { x.classList.remove('on'); });
+      chip.classList.add('on');
+      items.forEach(function (el) {
+        var show = f === 'all' || el.getAttribute('data-cats').split(' ').indexOf(f) > -1;
+        el.classList.toggle('hidden', !show);
+      });
+      document.querySelectorAll('.contents li').forEach(function (li) {
+        var id = li.querySelector('a').getAttribute('href').slice(1);
+        li.classList.toggle('hidden', document.getElementById(id).classList.contains('hidden'));
+      });
+      document.getElementById('qh-empty').style.display = visibleQhs().length ? 'none' : 'block';
+      updateExpandLabel();
+      var hh = document.getElementById('hard-hitters');
+      var anyHH = hh.querySelectorAll('.hh:not(.hidden)').length > 0;
+      hh.classList.toggle('hidden', !anyHH);
+      document.getElementById('contents').classList.toggle('hidden', !anyHH);
+      var w = document.getElementById('watch');
+      w.classList.toggle('hidden', w.querySelectorAll('.watch-item:not(.hidden)').length === 0);
+      var top = document.getElementById('toolbar').getBoundingClientRect().top + window.scrollY;
+      if (window.scrollY > top) window.scrollTo({ top: top, behavior: 'smooth' });
+    });
+  });
+
+  // Open a quick hit if linked directly
+  if (location.hash) {
+    var target = document.querySelector(location.hash);
+    if (target && target.classList.contains('qh')) target.classList.add('open');
+  }
+
+  // Toast
+  function toast(msg) {
+    var t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show');
+    setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+
+  // Email signup (same endpoint as the homepage)
+  var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwg9mCKnTspTcGlJ3hTO5KQ6OlhOYrFyX6G8A2Bjk65y7qGzP0hTDfh6G3uKnUxDZS2RA/exec';
+  document.getElementById('signup-btn').addEventListener('click', async function () {
+    var input = document.getElementById('email-input');
+    var note = document.getElementById('signup-note');
+    var email = input.value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      note.textContent = 'Please enter a valid email.'; note.style.color = '#B91C1C'; return;
+    }
+    var btn = this; btn.textContent = '...'; btn.disabled = true;
+    try {
+      var fd = new FormData(); fd.append('email', email); fd.append('source', 'weekly-update');
+      await fetch(APPS_SCRIPT_URL, { method: 'POST', body: fd, mode: 'no-cors' });
+      input.value = ''; note.textContent = "You're on the list."; note.style.color = '#1D3A6B';
+      toast("You're on the list");
+    } catch (e) {
+      note.textContent = 'Something went wrong. Try again.'; note.style.color = '#B91C1C';
+    } finally {
+      btn.textContent = 'Sign Me Up'; btn.disabled = false;
+    }
+  });
+</script>
+
+</body>
+</html>
