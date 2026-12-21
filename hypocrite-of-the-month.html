@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hypocrite of the Month | Political Hypocrites</title>
+  <meta name="description" content="One Republican. One Democrat. Every month. Same rules, same scoring, receipts attached. The first edition arrives in January 2027, looking back at December 2026." />
+  <link rel="canonical" href="https://politicalhypocrites.us/hypocrite-of-the-month" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hypocrite of the Month | Political Hypocrites" />
+  <meta property="og:description" content="One Republican. One Democrat. Every month. Same rules, same scoring, receipts attached. Starting January 2027." />
+  <meta property="og:url" content="https://politicalhypocrites.us/hypocrite-of-the-month" />
+  <meta property="og:image" content="https://politicalhypocrites.us/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --red: #B91C1C; --blue: #1D3A6B; --ink: #F5EDD8; --ink2: #EDE0C4;
+      --rule: rgba(0,0,0,0.10); --text: #1A0F05; --body: rgba(20,10,5,0.76); --muted: rgba(20,10,5,0.62);
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--ink); color: var(--text); font-family: 'Source Serif 4', Georgia, serif; min-height: 100vh; }
+    .top-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 3rem; border-bottom: 1px solid var(--rule); gap: 1rem; flex-wrap: wrap; }
+    .nav-left { font-family: 'Space Mono', monospace; font-size: 0.58rem; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; }
+    .nav-left:hover { color: var(--text); }
+    .nav-links { display: flex; gap: 0.8rem 1.8rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a { font-family: 'Space Mono', monospace; font-size: 0.62rem; text-decoration: none; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.2s; position: relative; }
+    .nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--red); transition: width 0.25s ease; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+    .page-header { max-width: 900px; margin: 0 auto; padding: 4.5rem 3rem 3rem; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 160px 1fr; gap: 2.5rem; align-items: center; }
+    .logo { width: 160px; aspect-ratio: 2 / 3; overflow: hidden; border: 1px solid var(--rule); box-shadow: 0 10px 30px rgba(20,10,5,0.12); }
+    .logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .page-label { font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--red); display: block; margin-bottom: 1.2rem; }
+    .page-title { font-family: 'Playfair Display', serif; font-weight: 900; font-size: clamp(2.5rem, 6vw, 4rem); line-height: 0.98; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
+    .page-title span { color: var(--red); font-style: italic; font-weight: 700; display: block; }
+    .page-desc { font-size: 1.02rem; line-height: 1.7; color: var(--body); max-width: 500px; margin-bottom: 1.5rem; }
+    .share-btn { display: inline-block; font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--body); text-decoration: none; border: 1px solid rgba(20,10,5,0.25); padding: 0.6rem 1rem; transition: all 0.2s; white-space: nowrap; }
+    .share-btn:hover { color: var(--text); border-color: var(--text); }
+
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 3rem; }
+    .launch { margin-top: 3rem; }
+    .launch-inner { background: var(--ink2); border: 1px solid var(--rule); padding: 2.6rem; position: relative; }
+    .launch-inner::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+    .launch h2 { font-family: 'Playfair Display', serif; font-weight: 900; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; margin-bottom: 0.8rem; }
+    .launch p { font-size: 1.02rem; line-height: 1.8; color: var(--body); }
+    .slots { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.8rem; }
+    .slot { background: var(--ink); border: 1px solid var(--rule); border-top: 3px solid; padding: 1.4rem 1.5rem; }
+    .slot.dem { border-top-color: var(--blue); }
+    .slot.rep { border-top-color: var(--red); }
+    .slot-party { font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; display: block; margin-bottom: 0.5rem; }
+    .dem .slot-party { color: var(--blue); }
+    .rep .slot-party { color: var(--red); }
+    .slot-status { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.2rem; }
+
+    .content { max-width: 780px; margin: 0 auto; padding: 1rem 3rem 0; }
+    .content h2 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.4rem, 2.6vw, 1.75rem); margin: 2.8rem 0 1rem; line-height: 1.2; }
+    .content p { font-size: 1.04rem; line-height: 1.85; color: var(--body); margin-bottom: 1.2rem; }
+    .content ol, .content ul { margin: 0 0 1.2rem 1.4rem; }
+    .content li { font-size: 1.04rem; line-height: 1.75; color: var(--body); padding: 0.25rem 0 0.25rem 0.3rem; }
+    .content li::marker { color: var(--red); font-weight: 600; }
+    .content strong { color: var(--text); font-weight: 600; }
+    .opinion-inline { display: inline-block; font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.12em; text-transform: uppercase; color: #fff; background: var(--red); padding: 0.15rem 0.45rem; margin-right: 0.4rem; vertical-align: middle; }
+
+    .signup { margin-top: 3.5rem; }
+    .signup-inner { border: 1px solid var(--rule); background: var(--ink2); padding: 3rem; position: relative; text-align: center; }
+    .signup-inner::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(to right, var(--blue) 50%, var(--red) 50%); }
+    .signup-title { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.7rem; margin-bottom: 0.6rem; }
+    .signup-text { font-size: 1rem; line-height: 1.7; color: var(--body); max-width: 480px; margin: 0 auto 1.6rem; }
+    .signup-form { display: flex; max-width: 440px; margin: 0 auto; border: 1px solid rgba(0,0,0,0.2); background: rgba(0,0,0,0.04); }
+    .signup-form:focus-within { border-color: var(--text); }
+    .signup-form input { flex: 1; padding: 0.85rem 1rem; background: transparent; border: none; outline: none; color: var(--text); font-family: 'Source Serif 4', serif; font-size: 1rem; min-width: 0; }
+    .signup-form input::placeholder { color: var(--muted); font-style: italic; }
+    .signup-form button { padding: 0.85rem 1.3rem; background: var(--red); color: #fff; border: none; cursor: pointer; font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; white-space: nowrap; }
+    .signup-form button:hover { background: #991b1b; }
+    .signup-note { font-family: 'Space Mono', monospace; font-size: 0.6rem; color: var(--muted); margin-top: 0.7rem; letter-spacing: 0.04em; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+    footer { background: #DFD0A8; border-top: 1px solid var(--rule); padding: 2rem 3rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 5rem; }
+    .footer-copy { font-family: 'Space Mono', monospace; font-size: 0.57rem; color: var(--muted); letter-spacing: 0.06em; }
+    .footer-note { font-size: 0.75rem; color: var(--muted); font-style: italic; max-width: 400px; text-align: right; line-height: 1.6; }
+    .bottom-rule { width: 100%; height: 4px; background: linear-gradient(to right, var(--red) 50%, var(--blue) 50%); }
+
+    @media (max-width: 720px) {
+      nav { padding: 1rem 1.5rem; }
+      .page-header { grid-template-columns: 1fr; padding: 3rem 1.5rem 2rem; gap: 1.5rem; }
+      .logo { width: 100%; aspect-ratio: 16 / 9; }
+      .logo img { object-position: 50% 42%; }
+      .wrap, .content { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .launch-inner, .signup-inner { padding: 2.2rem 1.4rem; }
+      .slots { grid-template-columns: 1fr; }
+      .signup-form { flex-direction: column; }
+      footer { flex-direction: column; align-items: flex-start; padding: 2rem 1.5rem; }
+      .footer-note { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-rule"></div>
+
+<nav>
+  <a href="/" class="nav-left">Political Hypocrites</a>
+  <ul class="nav-links">
+    <li><a href="/investigations">Investigations</a></li>
+    <li><a href="/current-events">Current Events</a></li>
+    <li><a href="/presidents">Presidents</a></li>
+    <li><a href="/opinions">Opinions</a></li>
+    <li><a href="/weekly-updates">Weekly Updates</a></li>
+    <li><a href="/hypocrite-of-the-month" class="active" aria-current="page">Hypocrite of the Month</a></li>
+    <li><a href="/about">About</a></li>
+  </ul>
+</nav>
+
+<header class="page-header">
+  <div class="logo"><img src="/logo.png" alt="Political Hypocrites logo: a blue hand and a red hand shaking above two divided crowds" /></div>
+  <div>
+    <span class="page-label">Coming January 2027</span>
+    <h1 class="page-title">Hypocrite <span>of the Month</span></h1>
+    <p class="page-desc">One Republican. One Democrat. Every month. I put what they said next to what they did, and I score both parties by the same rules.</p>
+    <a class="share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Hypocrite%20of%20the%20Month.%20One%20Republican.%20One%20Democrat.%20Same%20rules%20for%20both.%20Starting%20January%202027.&amp;url=https%3A%2F%2Fpoliticalhypocrites.us%2Fhypocrite-of-the-month">Share on X</a>
+  </div>
+</header>
+
+<main>
+  <section class="wrap launch">
+    <div class="launch-inner">
+      <h2>The first edition looks back at December 2026</h2>
+      <p>I will publish it in January, once the month is over and I can judge the whole thing. After that, each new edition will look back at the month before it.</p>
+      <div class="slots">
+        <div class="slot dem"><span class="slot-party">Democrat, December 2026</span><span class="slot-status">Announced in January</span></div>
+        <div class="slot rep"><span class="slot-party">Republican, December 2026</span><span class="slot-status">Announced in January</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="content">
+    <h2>Why I am doing this</h2>
+    <p><span class="opinion-inline">Opinion</span>Politicians count on us to forget. They say one thing when the cameras are on, do another when it matters, and trust that we will be too busy fighting each other to notice. I want to make that harder. Both parties do it, so both parties get one.</p>
+
+    <h2>What it takes to qualify</h2>
+    <p>For now, this is only for elected officials and declared candidates. To be considered, a case has to pass every one of these tests:</p>
+    <ol>
+      <li><strong>They said it.</strong> There is a direct quote, a video, or an official statement, read in full context.</li>
+      <li><strong>They did it.</strong> There is a vote, an order, a filing, a payment, or another documented action. Rumors do not count.</li>
+      <li><strong>The two truly conflict.</strong> It has to be the same issue under comparable circumstances.</li>
+      <li><strong>It is timely.</strong> The words, the action, or the proof came out that month.</li>
+      <li><strong>There is no honest explanation.</strong> Openly changing your mind because the facts changed is not hypocrisy.</li>
+    </ol>
+    <p>Family, health, and private life are off limits, unless their own conduct contradicts something they preach or legislate.</p>
+
+    <h2>How the score works</h2>
+    <p>Everyone gets one score out of 100. The higher the number, the bigger the hypocrite.</p>
+    <ul>
+      <li><strong>What raises it:</strong> how direct the contradiction is, how much harm it did, what they gained from it, how loudly they preached the opposite, how much power they had, and whether it is a pattern.</li>
+      <li><strong>What lowers it:</strong> a partly reasonable explanation, or owning up to it and correcting course.</li>
+      <li><strong>Credit where it is due:</strong> real, documented good work that month can take off up to 20 points. It can soften a score, but it cannot erase the hypocrisy.</li>
+    </ul>
+    <p><strong>It takes at least 60 to win.</strong> If nobody in a party gets there, that spot stays empty. I will not invent a winner to make the month look balanced.</p>
+
+    <h2>When I disagree with the score</h2>
+    <p>Some months I may see it differently than the numbers do. When that happens, it will be labeled a <strong>Political Hypocrites Opinion Override</strong>. I will show you who the score picked and explain why I went another way. An override can never skip the proof. What they said and what they did still have to be documented.</p>
+
+    <h2>Hold me to it</h2>
+    <p>The facts will be sourced. The scores are my judgment, made with the same rules for both parties. If a politician has given an explanation, I will include it, so you can read the record and decide for yourself.</p>
+  </div>
+
+  <section class="wrap signup">
+    <div class="signup-inner">
+      <h2 class="signup-title">Be there for the first one</h2>
+      <p class="signup-text">Leave your email and I will let you know when the December 2026 edition is out.</p>
+      <div class="signup-form">
+        <input type="email" id="email-input" placeholder="your@email.com" autocomplete="email" aria-label="Email address" />
+        <button type="button" id="signup-btn">Notify Me</button>
+      </div>
+      <p class="signup-note" id="signup-note" aria-live="polite">No spam. Just the record.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="footer-copy">© 2026 PoliticalHypocrites.us. United Above to Distract Below.</span>
+  <p class="footer-note">Nonpartisan. Democrats and Republicans held equally accountable. Not affiliated with any party, PAC, or candidate.</p>
+</footer>
+<div class="bottom-rule"></div>
+
+<script>
+  var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwg9mCKnTspTcGlJ3hTO5KQ6OlhOYrFyX6G8A2Bjk65y7qGzP0hTDfh6G3uKnUxDZS2RA/exec';
+  document.getElementById('signup-btn').addEventListener('click', async function () {
+    var input = document.getElementById('email-input');
+    var note = document.getElementById('signup-note');
+    var email = input.value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      note.textContent = 'Please enter a valid email.'; note.style.color = '#B91C1C'; return;
+    }
+    var btn = this; btn.textContent = '...'; btn.disabled = true;
+    try {
+      var fd = new FormData(); fd.append('email', email); fd.append('source', 'hypocrite-of-the-month');
+      await fetch(APPS_SCRIPT_URL, { method: 'POST', body: fd, mode: 'no-cors' });
+      input.value = ''; note.textContent = "You're on the list."; note.style.color = '#1D3A6B';
+    } catch (e) {
+      note.textContent = 'Something went wrong. Try again.'; note.style.color = '#B91C1C';
+    } finally {
+      btn.textContent = 'Notify Me'; btn.disabled = false;
+    }
+  });
+</script>
+
+</body>
+</html>
